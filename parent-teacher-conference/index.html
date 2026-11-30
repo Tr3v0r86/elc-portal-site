@@ -6,9 +6,9 @@
 <title>Parent teacher conference · ELC Portal</title>
 <meta name="robots" content="noindex">
 <meta name="theme-color" content="#F4F2EA">
-<meta name="description" content="Parent teacher conference at The City School on Friday 2 October. No school for children; your child's teacher will send you a link to book your time.">
+<meta name="description" content="Parent teacher conferences at The City School. There is no school for children on a conference day, and your child's teacher emails you a link to book your time.">
 <meta property="og:title" content="Parent teacher conference · ELC Portal">
-<meta property="og:description" content="Parent teacher conference at The City School on Friday 2 October. No school for children; your child's teacher will send you a link to book your time.">
+<meta property="og:description" content="Parent teacher conferences at The City School. There is no school for children on a conference day, and your child's teacher emails you a link to book your time.">
 <meta property="og:url" content="https://elcportal.elc.ac.th/parent-teacher-conference/">
 <meta property="og:image" content="https://elcportal.elc.ac.th/assets/icon-512.png">
 <meta property="og:type" content="website">
@@ -97,21 +97,36 @@
        broke production deploys silently).
        Chrome copied from open-evening/ so it is byte-identical by construction; shape
        section-stack, registered in docs/templates.md. No hero: no conference photo is in the blog
-       set, and open-house/ already ships without one. -->
+       set, and open-house/ already ships without one.
+       2026-11-30, issue 0289 (Trevor): the page stops being the October instance and serves every
+       City conference in the year. No date is typed on the page: render.js lists the upcoming
+       calendar rows whose href is this page ("Save these dates"), so the 10 Dec and 19 Mar rows
+       appear once their sheet cells point here. No slot length and no hours either: December
+       runs 25 minutes, August ran 20, and both live in the teacher's email. The lead paraphrases
+       the ELC Way (small by design so each child is known; families inside the learning as
+       partners), canonical text in the curriculum-overviews repo 00-sources. -->
   <main class="wrap sub" data-page="parent-teacher-conference">
       <div class="page-head">
         <span class="eyebrow">Parent teacher conference</span>
         <h1>Sit down with your child&rsquo;s teacher.</h1>
-        <p class="lead">Our October parent teacher conference is on Friday 2 October at The City School. It is the conversation about how your child has settled into the year: what their teacher has noticed, where the learning is heading, and what you are seeing at home.</p>
+        <p class="lead">We are a small school by design, so that your child&rsquo;s teacher knows who your child is and how they learn. On a conference day, school closes to children and you sit down with that teacher, one family at a time. Your teacher tells you what they have noticed and where the learning goes next. You tell them what you see at home.</p>
       </div>
 
       <div class="section">
-        <div class="sec-eyebrow"><span class="eyebrow">What we can tell you today</span><span class="ln"></span></div>
+        <div class="sec-eyebrow"><span class="eyebrow">How it works</span><span class="ln"></span></div>
         <div class="doc-list">
+          <!-- 0289: the three months restate the City calendar rows (2 Oct, 10 Dec, 19 Mar) and their
+               "(Progress)" / "(Report Card)" titles. If a row moves month or changes kind, this moves
+               in the same commit (docs/connections.md). -->
+          <div class="doc-row">
+            <span class="ic icx"><svg class="ig" aria-hidden="true"><use href="../assets/img/icons.svg#i-who"/></svg></span>
+            <div class="meta"><div class="nm">Three conferences a year</div>
+            <div class="sub">We hold a progress conference in October, a report card conference in December and a second progress conference in March.</div></div>
+          </div>
           <div class="doc-row">
             <span class="ic icx"><svg class="ig" aria-hidden="true"><use href="../assets/img/icons.svg#i-note"/></svg></span>
-            <div class="meta"><div class="nm">Friday 2 October</div>
-            <div class="sub">There is no school for children that day.</div></div>
+            <div class="meta"><div class="nm">No school for children</div>
+            <div class="sub">There are no classes on a conference day, so your child&rsquo;s teacher is free to meet each family.</div></div>
           </div>
           <div class="doc-row">
             <span class="ic icx"><svg class="ig" aria-hidden="true"><use href="../assets/img/icons.svg#i-map"/></svg></span>
@@ -121,7 +136,7 @@
           <div class="doc-row">
             <span class="ic icx"><svg class="ig" aria-hidden="true"><use href="../assets/img/icons.svg#i-ask"/></svg></span>
             <div class="meta"><div class="nm">Booking your time</div>
-            <div class="sub">Your child&rsquo;s teacher will email you a link to book. Watch for it from Monday 21 September.</div></div>
+            <div class="sub">Your child&rsquo;s teacher emails you a booking link in the weeks before each conference. If you can&rsquo;t find it, ask your teacher to send it again.</div></div>
           </div>
         </div>
       </div>
