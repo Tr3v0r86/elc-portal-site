@@ -112,29 +112,18 @@
         <p class="lead">We are a small school by design, so that your child&rsquo;s teacher knows who your child is and how they learn. On a conference day, school closes to children and you sit down with that teacher, one family at a time. Your teacher tells you what they have noticed and where the learning goes next.</p>
       </div>
 
-      <!-- 0289: all three City conferences listed by hand, past ones included, because "Save these
-           dates" drops a row once its day has passed. Dates and kinds restate the City calendar
-           rows (2 Oct, 10 Dec 2026, 19 Mar 2027). If a row moves, this section moves in the same
-           commit (docs/connections.md). -->
-      <div class="section">
-        <div class="sec-eyebrow"><span class="eyebrow">The three conferences this year</span><span class="ln"></span></div>
-        <div class="doc-list">
-          <div class="doc-row">
-            <span class="ic icx"><svg class="ig" aria-hidden="true"><use href="../assets/img/icons.svg#i-note"/></svg></span>
-            <div class="meta"><div class="nm">Friday 2 October: progress</div>
-            <div class="sub">The first conference is about how your child has settled into the year.</div></div>
-          </div>
-          <div class="doc-row">
-            <span class="ic icx"><svg class="ig" aria-hidden="true"><use href="../assets/img/icons.svg#i-note"/></svg></span>
-            <div class="meta"><div class="nm">Thursday 10 December: report card</div>
-            <div class="sub">You and your child&rsquo;s teacher go through the report card together.</div></div>
-          </div>
-          <div class="doc-row">
-            <span class="ic icx"><svg class="ig" aria-hidden="true"><use href="../assets/img/icons.svg#i-note"/></svg></span>
-            <div class="meta"><div class="nm">Friday 19 March: progress</div>
-            <div class="sub">The third conference looks at your child&rsquo;s progress since the report card.</div></div>
-          </div>
-        </div>
+      <!-- 0289: ONE date list for all three City conferences, past ones included (Trevor 2026-11-30:
+           "MAKE ONE PAGE that has all PTCs in it... even the page now should show the one before").
+           render.js "Save these dates" drops a row once its day has passed, so the rows are typed
+           here in the .ev-row markup render.js writes, and the inline script after render.js moves
+           the add-to-calendar buttons onto the rows still ahead and removes the save block. Dates
+           and titles restate the City calendar rows exactly (2 Oct, 10 Dec 2026, 19 Mar 2027): if a
+           row moves or is renamed, this list moves in the same commit (docs/connections.md). -->
+      <div class="section" id="conferences">
+        <div class="sec-eyebrow"><span class="eyebrow">This year's conferences</span><span class="ln"></span></div>
+        <div class="ev-row"><span class="dte">FRI 02 Oct</span><div class="ev-main"><div class="et">Parent Teacher Conferences (Progress)</div></div></div>
+        <div class="ev-row"><span class="dte">THU 10 Dec</span><div class="ev-main"><div class="et">Parent Teacher Conferences (Report Card)</div></div></div>
+        <div class="ev-row"><span class="dte">FRI 19 Mar</span><div class="ev-main"><div class="et">Parent Teacher Conference (Progress)</div></div></div>
       </div>
 
       <div class="section">
@@ -193,6 +182,35 @@
 
   <script src="../assets/data.js"></script>
   <script src="../assets/render.js"></script>
+  <!-- 0289 (Trevor 2026-11-30): render.js draws the add-to-calendar buttons only in its own "Save these dates" block.
+       This moves each button onto the matching row of the fixed list and drops the block, so the list is the only date list.
+       Titles must match the calendar rows exactly; an unmatched row keeps the block. -->
+  <script>
+  (function () {
+    var list = document.getElementById('conferences');
+    if (!list) return;
+    var secs = document.querySelectorAll('main .section');
+    var save = null, i, j, k;
+    for (i = 0; i < secs.length; i++) {
+      if (secs[i] !== list && secs[i].querySelector('.cal-actions')) { save = secs[i]; break; }
+    }
+    if (!save) return;
+    var rows = save.querySelectorAll('.ev-row');
+    var targets = list.querySelectorAll('.ev-row');
+    var all = true;
+    for (j = 0; j < rows.length; j++) {
+      var et = rows[j].querySelector('.et');
+      var act = rows[j].querySelector('.cal-actions');
+      var hit = null;
+      for (k = 0; k < targets.length; k++) {
+        var tt = targets[k].querySelector('.et');
+        if (et && tt && tt.textContent === et.textContent) { hit = targets[k]; break; }
+      }
+      if (hit && act) hit.appendChild(act); else all = false;
+    }
+    if (all) save.parentNode.removeChild(save);
+  })();
+  </script>
   <script src="../assets/contour.js"></script>
   <script src="../assets/feedback.js"></script>
   <script src="../assets/install.js"></script>
