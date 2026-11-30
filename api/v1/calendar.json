@@ -1,6 +1,6 @@
 {
   "term": "Term 1",
-  "generated": "2026-11-27T08:07:08.278Z",
+  "generated": "2026-11-30T02:56:53.351Z",
   "events": [
     {
       "date": "2026-07-29",
@@ -519,6 +519,18 @@
       "sub": "For parents, staff and children"
     },
     {
+      "date": "2026-12-15",
+      "cat": "event",
+      "type": "purple",
+      "aud": "parent",
+      "nopage": true,
+      "time": "7:45 am to 8:15 am",
+      "venue": "Tree House",
+      "homeonly": true,
+      "title": "Christmas Solos - Strings and Guitar",
+      "sub": "7:45 to 8:15 am in the Tree House"
+    },
+    {
       "date": "2026-12-16",
       "cat": "holiday",
       "type": "purple",
@@ -526,6 +538,18 @@
       "nopage": true,
       "title": "The Royal Cremation Ceremony of Her Majesty Queen Sirikit, The Queen Mother",
       "sub": "No school for children"
+    },
+    {
+      "date": "2026-12-17",
+      "cat": "event",
+      "type": "purple",
+      "aud": "parent",
+      "nopage": true,
+      "time": "7:45 am to 8:15 am",
+      "venue": "Tree House",
+      "homeonly": true,
+      "title": "Christmas Solos - Singing and Piano",
+      "sub": "7:45 to 8:15 am in the Tree House"
     },
     {
       "date": "2026-12-17",
@@ -544,6 +568,18 @@
       "nopage": true,
       "title": "Last Day of ASA's",
       "sub": ""
+    },
+    {
+      "date": "2026-12-18",
+      "cat": "event",
+      "type": "purple",
+      "aud": "parent",
+      "nopage": true,
+      "time": "7:45 am to 8:15 am",
+      "venue": "Tree House",
+      "homeonly": true,
+      "title": "Christmas Solos - Drums and Piano",
+      "sub": "7:45 to 8:15 am in the Tree House"
     },
     {
       "date": "2026-12-18",

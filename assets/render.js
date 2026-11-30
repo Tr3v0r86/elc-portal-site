@@ -159,8 +159,8 @@
      to the OTHER campus's calendar: Trevor tapped a Thong Lor holiday and landed on City.
      On a campus mount the fallback is dropped, so the row renders as plain text exactly as the
      grid popover and the agenda on the same page already do. Returns null for "not a link". */
-  function dayEvHref(own, ext, isCampus, root) {
-    return own || ext || (isCampus ? null : (root + 'calendar/'));
+  function dayEvHref(own, ext, isCampus, root, homeonly) {
+    return own || ext || ((isCampus || homeonly) ? null : (root + 'calendar/'));   // 0288: a homeonly row is not on calendar/
   }
   // La Comunità split (issue 0071): comunita:true rows live on community/ and stay off
   // every CORE calendar surface. This is THE filter point: the week strip, the coming-up
@@ -186,10 +186,14 @@
      rows (0272, Trevor 2026-09-23: "show community on the calendar as well"); City rows still
      link to community/, which stays their RSVP home.
      comingUpRows: the City home band. City core rows plus CITY comunita rows. PE rows of any
-     kind never belong here - the band renders on site/index.html only, which is the City home. */
+     kind never belong here - the band renders on site/index.html only, which is the City home.
+
+     homeonly (issue 0288; Trevor 2026-11-30, explicit yes in the exchange): a row on the home
+     week strip + coming-up band ONLY. calSurfaceRows drops it (agenda + month grid); comingUpRows
+     and the week strip keep it by not filtering. */
   function calSurfaceRows(P, pe) {
-    return pe ? (P.peEvents || []).filter(function (e) { return e.pe === pe; })
-              : (P.calendarEvents || []);
+    return (pe ? (P.peEvents || []).filter(function (e) { return e.pe === pe; })
+               : (P.calendarEvents || [])).filter(function (e) { return !e.homeonly; });
   }
   function comingUpRows(P) {
     return coreRows(P.calendarEvents)
@@ -436,6 +440,8 @@
   console.assert(calSurfaceRows(CS_FIX, 'thonglor').length === 2 && calSurfaceRows(CS_FIX, 'thonglor').some(function (e) { return e.comunita; }), 'calSurfaceRows: a PE calendar KEEPS its own comunita rows');
   console.assert(calSurfaceRows(CS_FIX, 'thonglor').every(function (e) { return e.pe === 'thonglor'; }), 'calSurfaceRows: one campus only, never a sibling campus');
   console.assert(comingUpRows(CS_FIX).length === 2 && !comingUpRows(CS_FIX).some(function (e) { return e.pe; }), 'comingUpRows: City core + City comunita, and NO PE row of any kind');
+  console.assert(calSurfaceRows({ peEvents: [{ pe: 'thonglor' }, { pe: 'thonglor', homeonly: true }] }, 'thonglor').length === 1, 'homeonly (0288): the PE branch of calSurfaceRows drops it too');
+  console.assert(calSurfaceRows({ calendarEvents: [{ title: 'a' }, { title: 'h', homeonly: true }] }, null).length === 1 && comingUpRows({ calendarEvents: [{ title: 'a' }, { title: 'h', homeonly: true }] }).length === 2, 'homeonly (0288): calSurfaceRows drops it, comingUpRows keeps it');
   console.assert(calSurfaceRows({}, null).length === 0 && calSurfaceRows({}, 'thonglor').length === 0 && comingUpRows({}).length === 0, 'campus scoping: tolerates missing islands');
   console.assert(Object.keys(expandByDate([{ date: '2026-10-12', until: '2026-10-16', title: 'x' }])).length === 5, 'expandByDate: until four days out yields five day keys');
   console.assert(Object.keys(expandByDate([{ date: '2026-10-12', title: 'x' }])).length === 1, 'expandByDate: no until yields one day key');
@@ -486,6 +492,7 @@
   // nowhere of its own to go must be a non-link, never the City calendar; the City home keeps
   // its fallback, because there /calendar/ IS where more detail lives.
   console.assert(dayEvHref(null, null, true, '../../') === null, 'dayEvHref: a campus row with no destination is NOT a link (never the City calendar)');
+  console.assert(dayEvHref(null, null, false, '', true) === null && dayEvHref(null, 'https://x.test/', false, '', true) === 'https://x.test/', 'dayEvHref (0288): a homeonly row never falls back to calendar/, but keeps its page or ext link');
   console.assert(dayEvHref(null, null, false, '') === 'calendar/', 'dayEvHref: the City home still falls back to its own calendar');
   console.assert(dayEvHref('hopes-and-wishes/', null, true, '../../') === 'hopes-and-wishes/', 'dayEvHref: a campus row WITH a page still links');
   console.assert(dayEvHref(null, 'https://www.elc.ac.th/summer-school/', true, '../../') === 'https://www.elc.ac.th/summer-school/', 'dayEvHref: a campus row with an external link still links');
@@ -1037,7 +1044,7 @@
               // comunita row on either campus, so this is not the 0131 cross-campus fallback.
               var wComm = commHref(e);   // 0277: own page outranks the card
               var wxt = (wComm || evHref(e.href)) ? null : (extUrl(e) || thaiHolidayUrl(e));   // 0142
-              var h = wComm || dayEvHref(evHref(e.href), wxt, !!wkPe, ROOT);   // 0131: no cross-campus fallback
+              var h = wComm || dayEvHref(evHref(e.href), wxt, !!wkPe, ROOT, e.homeonly);   // 0131: no cross-campus fallback
               // 2026-08-06 (Trevor): the Parents/Children keys came off the strip, so a holiday
               // says it in words instead of relying on a dot shape. Every day of a multi-day
               // break carries it, because 0114 expands the range across all of them.
@@ -1522,14 +1529,15 @@
       : (P.peEvents || []).filter(function (e) { return e.pe === (calSrc === 'pe-samakee' ? 'samakee' : 'thonglor'); });
 
     // Print sheet = key dates only. Workshops + parent socials stay on the live
-    // calendar and the subscribe feed (build-api.mjs, unfiltered), off the printed
+    // calendar and the subscribe feed (build-api.mjs, filtered for homeonly rows only), off the printed
     // fridge sheet so it fits one page (0065 density; Trevor 2026-07-21). cat is the
     // SSOT's own human-set field, so Sarah tunes what prints by setting it in the sheet
     // (no title-matching here: the ingest does zero inference, 2026-07-20 decision).
     var PRINT_SKIP = { workshop: 1, social: 1 };
-    calRows = calRows.filter(function (e) { return !PRINT_SKIP[e.cat]; });
-    console.assert([{ cat: 'workshop' }, { cat: 'holiday' }, { cat: 'social' }, { cat: 'event' }]
-      .filter(function (e) { return !PRINT_SKIP[e.cat]; }).length === 2, 'print sheet: drops workshop + social, keeps the rest');
+    var printKeep = function (e) { return !PRINT_SKIP[e.cat] && !e.homeonly; };   // homeonly: issue 0288
+    calRows = calRows.filter(printKeep);
+    console.assert([{ cat: 'workshop' }, { cat: 'holiday' }, { cat: 'social' }, { cat: 'event' }, { cat: 'event', homeonly: true }]
+      .filter(printKeep).length === 2, 'print sheet: drops workshop + social, keeps the rest');
 
     // Category glyph + label. Grayscale-safe: the shape carries meaning without
     // colour, so the key survives a black-and-white print (WCAG 1.4.1 precedent).
