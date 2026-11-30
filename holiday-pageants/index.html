@@ -72,7 +72,7 @@
        teacher email. Refused: budget, rehearsal schedule, setlists, last year's Plan B.
        ONE shared page for every pageant (Trevor 2026-11-18, said twice): all four City rows href here and
        frozen render.js lists each performance with its date under the page head. -->
-  <main class="wrap sub" data-page="holiday-pageants">
+  <main class="wrap sub" data-page="holiday-pageants" data-cal-save="off">
       <div class="page-hero"><img src="../assets/img/blog/christmas-musical-1.jpg" alt="Children in reindeer antlers, elf hats and festive clothes singing and dancing on tiered stages"><span class="cap">ELC International Schools</span></div>
       <div class="page-head">
         <span class="eyebrow">Holiday pageants</span>
@@ -83,7 +83,9 @@
       <!-- 0290: all four performances stay listed all year. render.js "Save these dates" drops a row the
            day after it happens, so by 30 Nov the page showed the 11 Dec concert alone. These dates and
            titles restate the four City calendar rows that href here: if a row moves or is renamed, this
-           list moves in the same commit (docs/connections.md). Same .ev-row markup render.js writes. -->
+           list moves in the same commit (docs/connections.md). Same .ev-row markup render.js writes.
+           data-cal-save="off" on <main> (Trevor 2026-11-30): the save block repeated the 11 Dec row above
+           this list, so it is off and this list is the only date list. Add-to-calendar stays on the calendar. -->
       <div class="section">
         <div class="sec-eyebrow"><span class="eyebrow">This year's performances</span><span class="ln"></span></div>
         <div class="ev-row"><span class="dte">MON 23 Nov</span><div class="ev-main"><div class="et">Y1 and Y2 Holiday Pageant</div></div></div>
