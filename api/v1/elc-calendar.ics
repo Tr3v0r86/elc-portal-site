@@ -483,13 +483,13 @@ URL:https://elcportal.elc.ac.th/calendar/
 DESCRIPTION:Details: https://elcportal.elc.ac.th/calendar/
 END:VEVENT
 BEGIN:VEVENT
-UID:20261217-k1-and-dove-centre-fun-field-day@portal.elc.ac.th
+UID:20261217-k1-to-y1-and-dove-programme-fun-field-day@portal.elc.ac.th
 DTSTAMP:20261217T000000Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
-SUMMARY:K1 and Dove Centre Fun Field Day
-URL:https://elcportal.elc.ac.th/calendar/
-DESCRIPTION:Details: https://elcportal.elc.ac.th/calendar/
+SUMMARY:K1 to Y1 and Dove Programme Fun Field Day
+URL:https://elcportal.elc.ac.th/fun-field-day/
+DESCRIPTION:Details: https://elcportal.elc.ac.th/fun-field-day/
 END:VEVENT
 BEGIN:VEVENT
 UID:20261217-last-day-of-asa-s@portal.elc.ac.th
@@ -526,6 +526,15 @@ DTEND;VALUE=DATE:20270112
 SUMMARY:School resumes for Term 2
 URL:https://elcportal.elc.ac.th/calendar/
 DESCRIPTION:Details: https://elcportal.elc.ac.th/calendar/
+END:VEVENT
+BEGIN:VEVENT
+UID:20270115-y2-to-y6-fun-field-day@portal.elc.ac.th
+DTSTAMP:20270115T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Y2 to Y6 Fun Field Day
+URL:https://elcportal.elc.ac.th/fun-field-day/
+DESCRIPTION:Details: https://elcportal.elc.ac.th/fun-field-day/
 END:VEVENT
 BEGIN:VEVENT
 UID:20270118-parent-coffee-morning@portal.elc.ac.th

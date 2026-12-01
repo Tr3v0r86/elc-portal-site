@@ -1,6 +1,6 @@
 {
   "term": "Term 1",
-  "generated": "2026-12-01T01:11:20.310Z",
+  "generated": "2026-12-01T05:08:45.672Z",
   "events": [
     {
       "date": "2026-07-29",
@@ -555,8 +555,7 @@
       "cat": "athletics",
       "type": "purple",
       "aud": "child",
-      "nopage": true,
-      "title": "K1 and Dove Centre Fun Field Day",
+      "title": "K1 to Y1 and Dove Programme Fun Field Day",
       "sub": ""
     },
     {
@@ -606,6 +605,14 @@
       "aud": "child",
       "nopage": true,
       "title": "School resumes for Term 2",
+      "sub": ""
+    },
+    {
+      "date": "2027-01-15",
+      "cat": "athletics",
+      "type": "purple",
+      "aud": "child",
+      "title": "Y2 to Y6 Fun Field Day",
       "sub": ""
     },
     {
