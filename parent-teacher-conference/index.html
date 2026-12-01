@@ -105,26 +105,14 @@
        runs 25 minutes, August ran 20, and both live in the teacher's email. The lead paraphrases
        the ELC Way (small by design so each child is known; families inside the learning as
        partners), canonical text in the curriculum-overviews repo 00-sources. -->
-  <main class="wrap sub" data-page="parent-teacher-conference">
+  <main class="wrap sub" data-page="parent-teacher-conference" data-cal-save="all" data-cal-save-title="This year's conferences">
       <div class="page-head">
         <span class="eyebrow">Parent teacher conference</span>
         <h1>Sit down with your child&rsquo;s teacher.</h1>
         <p class="lead">We are a small school by design, so that your child&rsquo;s teacher knows who your child is and how they learn. On a conference day, school closes to children and you sit down with that teacher, one family at a time. Your teacher tells you what they have noticed and where the learning goes next.</p>
       </div>
 
-      <!-- 0289: ONE date list for all three City conferences, past ones included (Trevor 2026-11-30:
-           "MAKE ONE PAGE that has all PTCs in it... even the page now should show the one before").
-           render.js "Save these dates" drops a row once its day has passed, so the rows are typed
-           here in the .ev-row markup render.js writes, and the inline script after render.js moves
-           the add-to-calendar buttons onto the rows still ahead and removes the save block. Dates
-           and titles restate the City calendar rows exactly (2 Oct, 10 Dec 2026, 19 Mar 2027): if a
-           row moves or is renamed, this list moves in the same commit (docs/connections.md). -->
-      <div class="section" id="conferences">
-        <div class="sec-eyebrow"><span class="eyebrow">This year's conferences</span><span class="ln"></span></div>
-        <div class="ev-row"><span class="dte">FRI 02 Oct</span><div class="ev-main"><div class="et">Parent Teacher Conferences (Progress)</div></div></div>
-        <div class="ev-row"><span class="dte">THU 10 Dec</span><div class="ev-main"><div class="et">Parent Teacher Conferences (Report Card)</div></div></div>
-        <div class="ev-row"><span class="dte">FRI 19 Mar</span><div class="ev-main"><div class="et">Parent Teacher Conference (Progress)</div></div></div>
-      </div>
+      <!-- 0289: the date list is drawn by render.js from the City calendar rows whose href is this page, past ones included (data-cal-save="all" on main), each with its add-to-calendar buttons. Nothing is typed here; next year's rows replace these by themselves. -->
 
       <div class="section">
         <div class="sec-eyebrow"><span class="eyebrow">How it works</span><span class="ln"></span></div>
@@ -182,35 +170,6 @@
 
   <script src="../assets/data.js"></script>
   <script src="../assets/render.js"></script>
-  <!-- 0289 (Trevor 2026-11-30): render.js draws the add-to-calendar buttons only in its own "Save these dates" block.
-       This moves each button onto the matching row of the fixed list and drops the block, so the list is the only date list.
-       Titles must match the calendar rows exactly; an unmatched row keeps the block. -->
-  <script>
-  (function () {
-    var list = document.getElementById('conferences');
-    if (!list) return;
-    var secs = document.querySelectorAll('main .section');
-    var save = null, i, j, k;
-    for (i = 0; i < secs.length; i++) {
-      if (secs[i] !== list && secs[i].querySelector('.cal-actions')) { save = secs[i]; break; }
-    }
-    if (!save) return;
-    var rows = save.querySelectorAll('.ev-row');
-    var targets = list.querySelectorAll('.ev-row');
-    var all = true;
-    for (j = 0; j < rows.length; j++) {
-      var et = rows[j].querySelector('.et');
-      var act = rows[j].querySelector('.cal-actions');
-      var hit = null;
-      for (k = 0; k < targets.length; k++) {
-        var tt = targets[k].querySelector('.et');
-        if (et && tt && tt.textContent === et.textContent) { hit = targets[k]; break; }
-      }
-      if (hit && act) hit.appendChild(act); else all = false;
-    }
-    if (all) save.parentNode.removeChild(save);
-  })();
-  </script>
   <script src="../assets/contour.js"></script>
   <script src="../assets/feedback.js"></script>
   <script src="../assets/install.js"></script>

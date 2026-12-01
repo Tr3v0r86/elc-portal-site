@@ -2176,14 +2176,16 @@
   }
   /* Pure, so the asserts below can drive it: `resolve` is absHref in the live call and a stub
      in the self-check. Dedupe keeps campus in the key, so two campuses sharing a date stay two
-     rows (both real, both savable) while a row listed twice collapses. */
-  function savePageRows(rows, resolve, pageUrl, todayISO) {
+     rows (both real, both savable) while a row listed twice collapses.
+
+     ALL DATES, PAST INCLUDED, BY OPT-IN (Trevor 2026-12-01, issues 0289 and 0290). data-cal-save="all" on the main keeps rows whose day has passed, so a page that is the year's record of an event (parent-teacher-conference/, holiday-pageants/) lists every date with its buttons and rebuilds itself from next year's calendar rows. data-cal-save-title="..." replaces the heading on such a page. Neither attribute changes any page that does not set it. */
+  function savePageRows(rows, resolve, pageUrl, todayISO, all) {
     var here = normPageUrl(pageUrl), seen = {}, out = [];
     (rows || []).forEach(function (e) {
       if (!e || !e.href || !e.date) return;
       var abs = resolve(e.href);
       if (!abs || normPageUrl(abs) !== here) return;
-      if (!isUpcoming(e, todayISO)) return;
+      if (!all && !isUpcoming(e, todayISO)) return;
       var k = e.date + '|' + e.title + '|' + (e.pe || '');
       if (seen[k]) return;
       seen[k] = 1;
@@ -2210,14 +2212,18 @@
   console.assert(savePageRows(LK_FIX, LK_RESOLVE, 'https://x.test/loy-krathong/', '2026-09-16').length === 3, 'savePageRows: three campus rows, the duplicate collapsed, the past row and the other page dropped');
   console.assert(savePageRows(LK_FIX, LK_RESOLVE, 'https://x.test/loy-krathong/', '2026-09-16')[2].pe === 'thonglor', 'savePageRows: sorted by date, Thong Lor last');
   console.assert(spansCampuses(savePageRows(LK_FIX, LK_RESOLVE, 'https://x.test/loy-krathong/', '2026-09-16')), 'savePageRows: the Loy Krathong set spans campuses, so every row gets its campus');
+  console.assert(savePageRows(LK_FIX, LK_RESOLVE, 'https://x.test/loy-krathong/', '2026-09-16', true).length === 4, 'savePageRows: all=true keeps the past row, the duplicate still collapses');
+  console.assert(savePageRows(LK_FIX, LK_RESOLVE, 'https://x.test/loy-krathong/', '2026-09-16', true)[0].title === 'Last year', 'savePageRows: all=true is still sorted by date');
   console.assert(savePageRows(LK_FIX, LK_RESOLVE, 'https://x.test/lunch/', '2026-09-16').length === 0, 'savePageRows: a page no row points at renders nothing, so no opt-out list is needed');
   console.assert(savePageRows([{ date: '2026-11-24', href: '../up/', title: 'x' }], function () { return null; }, 'https://x.test/loy-krathong/', '2026-09-16').length === 0, 'savePageRows: an href the grammar rejects never matches a page');
 
   var saveMain = document.querySelector('main');
   var saveHead = saveMain && saveMain.querySelector('.page-head');
   if (saveMain && saveHead && saveMain.getAttribute('data-cal-save') !== 'off' && !saveMain.querySelector('.ics-btn')) {
+    var saveMode = saveMain.getAttribute('data-cal-save');
+    var saveTitle = saveMain.getAttribute('data-cal-save-title');
     var saveHere = normPageUrl(location.origin + location.pathname);
-    var saveRows = savePageRows((P.calendarEvents || []).concat(P.peEvents || []), absHref, saveHere, bkkToday);
+    var saveRows = savePageRows((P.calendarEvents || []).concat(P.peEvents || []), absHref, saveHere, bkkToday, saveMode === 'all');
     if (saveRows.length) {
       var saveSpans = spansCampuses(saveRows);
       var saveWrap = document.createElement('div');
@@ -2241,6 +2247,7 @@
             calActions(e.date, e.title, e.sub, e.href, e.until, saveHere, e.time, e.venue) +
             '</div>';
         }).join('');
+      if (saveTitle) saveWrap.querySelector('.eyebrow').textContent = saveTitle;
       saveHead.parentNode.insertBefore(saveWrap, saveHead.nextSibling);
     }
   }
