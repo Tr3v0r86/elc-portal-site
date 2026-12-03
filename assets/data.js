@@ -327,17 +327,15 @@ window.PORTAL = {
     // ⚠ The activities@elc.ac.th address is PLAIN TEXT here, not a link: render.js sets the
     // body with textContent, and a note gets exactly ONE cta, which Trevor asked to spend on
     // the ASA page. The address IS a live mailto one tap away on asa/ (site/asa/index.html:147).
-    // Payal's November note, LIVE 2026-11-02 on Trevor's word. A compaction of the topline of
-    // her November Digest email (sent 2026-11-02 to families, linking "the full story" to this
-    // page): November as a month of celebrations (holiday pageants, Loy Krathong) and the
-    // alumni celebration of Tun. Same rules as October: NO dates in the body (Trevor: "more of
-    // a 'this month...'"), the event list is NOT here (every item is a calendar row), no cta
-    // (the Tun story the digest points at sits in the Kob khun wall at the foot of this same
-    // page, and a cta cannot carry an anchor: evHref takes bare directory paths only).
-    // Replaces her October note (retired below).
-    { from: '2026-11-02', eyebrow: 'A note from Payal', when: '',
-      title: 'November is a month of celebrations.',
-      body: "As we approach the end of term, November is shaping up to be a wonderful month of celebrations across our ELC community. With the holiday season just around the corner, there is plenty of excitement in the air as our children prepare for performances, festivities and special moments together. From our holiday pageants to Loy Krathong, we look forward to bringing our community together to share in the joy, creativity and spirit of the season. We would also like to celebrate one of our ELC alumni, Tun, and an achievement that has made us incredibly proud: his full story is at the foot of this page. It is always a joy to see our former students carry their curiosity, enthusiasm and love of learning into the next chapter of their journeys. As always, our doors are open. Please don't hesitate to reach out with any questions, concerns or feedback.",
+    // Payal's December note, 2026-12-03 on Trevor's ask (issue 0292). A compaction of the topline of
+    // her December Digest email (sent 2026-12-01): Term 1 reflection, Art from the Heart, Years 7
+    // and 8. Same rules as Oct/Nov: no dates in the body, no event list. The cta spends the note's
+    // one link on december-digest/, the snapshot page that carries the main points and the dates
+    // before the break. Replaces her November note (retired below).
+    { from: '2026-12-03', eyebrow: 'A note from Payal', when: '',
+      title: 'A term to reflect on and celebrate.',
+      body: "As we approach the end of Term 1, we are proud to reflect on a term filled with wonderful achievements and memorable experiences, from our Magic of Maths festival to our trips to Ayutthaya and Kanchanaburi and our football and swimming teams. This is also a month of compassion. The funds raised at our Art from the Heart auction in April helped three children receive life-saving heart surgery in August, and all three are now recovering well at home. Looking ahead, plans for our Years 7 and 8 campus and programme are officially underway, and we look forward to welcoming our first Middle School cohort in August 2027. On behalf of the entire ELC team, I wish you and your families a restful and joyful winter break.",
+      cta: { href: 'december-digest/', label: 'See the December digest at a glance' },
       photo: 'hos.png',
       sig: 'Payal Kogar · Head of Schools and Pedagogista' }
 
@@ -345,6 +343,21 @@ window.PORTAL = {
     // To go live: uncomment ONE row, comment the row it replaces (one note at a time),
     // set `from` to today or earlier, deploy.
     // Optional cta (plan 1.5): renders as one link after the body, gone after `until`.
+    //
+    // Payal's November note, RETIRED 2026-12-03 when her December note replaced it.
+    // // Payal's November note, LIVE 2026-11-02 on Trevor's word. A compaction of the topline of
+    // // her November Digest email (sent 2026-11-02 to families, linking "the full story" to this
+    // // page): November as a month of celebrations (holiday pageants, Loy Krathong) and the
+    // // alumni celebration of Tun. Same rules as October: NO dates in the body (Trevor: "more of
+    // // a 'this month...'"), the event list is NOT here (every item is a calendar row), no cta
+    // // (the Tun story the digest points at sits in the Kob khun wall at the foot of this same
+    // // page, and a cta cannot carry an anchor: evHref takes bare directory paths only).
+    // // Replaces her October note (retired below).
+    // { from: '2026-11-02', eyebrow: 'A note from Payal', when: '',
+    //   title: 'November is a month of celebrations.',
+    //   body: "As we approach the end of term, November is shaping up to be a wonderful month of celebrations across our ELC community. With the holiday season just around the corner, there is plenty of excitement in the air as our children prepare for performances, festivities and special moments together. From our holiday pageants to Loy Krathong, we look forward to bringing our community together to share in the joy, creativity and spirit of the season. We would also like to celebrate one of our ELC alumni, Tun, and an achievement that has made us incredibly proud: his full story is at the foot of this page. It is always a joy to see our former students carry their curiosity, enthusiasm and love of learning into the next chapter of their journeys. As always, our doors are open. Please don't hesitate to reach out with any questions, concerns or feedback.",
+    //   photo: 'hos.png',
+    //   sig: 'Payal Kogar · Head of Schools and Pedagogista' }
     //
     // Payal's October note, RETIRED 2026-11-02 when her November note replaced it.
     // Payal's October note, LIVE 2026-10-05 on Trevor's word. A compaction of the topline of
