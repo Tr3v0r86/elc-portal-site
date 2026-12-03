@@ -891,7 +891,7 @@ window.PORTAL = {
     { date: '2026-11-24', cat: 'event', type: 'purple', aud: 'child', href: 'loy-krathong/', pe: 'samakee', title: 'Loy Krathong Celebrations', sub: '' },
     { date: '2026-12-07', cat: 'holiday', type: 'purple', aud: 'holiday', nopage: true, pe: 'samakee', title: 'King Rama IX Birthday and National Day', sub: 'Substitution day.' },
     { date: '2026-12-14', cat: 'event', type: 'purple', aud: 'parent', nopage: true, pe: 'samakee', title: 'Winter Celebration and Christmas Brunch', sub: '' },
-    { date: '2026-12-16', cat: 'event', type: 'purple', aud: 'parent', nopage: true, pe: 'samakee', title: 'The Royal Cremation Ceremony of Her Majesty Queen Sirikit, The Queen Mother', sub: 'The Purple Elephant is open as usual' },
+    { date: '2026-12-16', cat: 'holiday', type: 'purple', aud: 'holiday', nopage: true, pe: 'samakee', title: 'The Royal Cremation Ceremony of Her Majesty Queen Sirikit, The Queen Mother', sub: 'No school for children' },
     { date: '2026-12-18', cat: 'event', type: 'gold', aud: 'parent', nopage: true, pe: 'samakee', title: 'Last day of Term 1', sub: 'Early dismissal. Hometime 11:00 for T1 and T2, 11:30 for K1 and K2.' },
     { date: '2026-12-21', cat: 'holiday', type: 'purple', aud: 'holiday', until: '2026-12-31', nopage: true, pe: 'samakee', title: 'Holiday: Christmas and New Year', sub: 'to 31 Dec' },
     { date: '2027-01-01', cat: 'holiday', type: 'purple', aud: 'holiday', until: '2027-01-08', nopage: true, pe: 'samakee', title: 'Holiday: Christmas and New Year', sub: 'to 8 Jan' },
