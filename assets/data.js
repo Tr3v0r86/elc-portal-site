@@ -867,7 +867,7 @@ window.PORTAL = {
     { date: '2027-05-05', cat: 'workshop', type: 'purple', aud: 'parent', nopage: true, title: 'Little Steps, Big Futures: charting your child\'s K to 6 journey', sub: '' },
     { date: '2027-05-06', cat: 'workshop', type: 'purple', aud: 'parent', nopage: true, title: 'Little Steps, Big Futures: charting your child\'s K to 6 journey', sub: '' },
     { date: '2027-05-10', cat: 'event', type: 'purple', aud: 'parent', nopage: true, title: 'New Families and The Purple Elephant Families to ELC', sub: 'Afternoon K1 session' },
-    { date: '2027-05-20', cat: 'holiday', type: 'purple', aud: 'holiday', nopage: true, title: 'Visakha Bucha Day : normal school day', sub: 'Normal school day' },
+    { date: '2027-05-20', cat: 'event', type: 'purple', aud: 'parent', nopage: true, title: 'Visakha Bucha Day : normal school day', sub: 'Normal school day' },
     { date: '2027-05-27', cat: 'event', type: 'purple', aud: 'child', nopage: true, title: 'Wan Wai Khru: Teacher\'s Appreciation Day', sub: '' },
     { date: '2027-06-03', cat: 'event', type: 'purple', aud: 'child', nopage: true, title: 'The Queen\'s Birthday: holiday', sub: 'Holiday' },
     { date: '2027-06-07', cat: 'social', type: 'purple', aud: 'parent', nopage: true, comunita: true, title: 'Parent coffee morning', sub: '' },
