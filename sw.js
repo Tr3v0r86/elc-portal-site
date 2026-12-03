@@ -20,7 +20,7 @@
    byte-comparing THIS FILE: leave it identical and reg.update() finds nothing, no
    controllerchange fires, and the update flow in render.js never runs. A themed-asset fix
    that changes only app.css would therefore never reach a family who does not navigate. */
-const CACHE = "elc-portal-shell-v88";
+const CACHE = "elc-portal-shell-v89";
 
 const SHELL = [
   "./",
@@ -120,10 +120,8 @@ const SHELL = [
   "assets/fonts/newsreader-normal-997f7492.woff2",
   "assets/fonts/saira-stencil-one-normal-3e238e76.woff2",
   "assets/fonts/saira-stencil-one-normal-7d6d2bdf.woff2",
-  "assets/fonts/space-mono-normal-45cbe05a.woff2",
-  "assets/fonts/space-mono-normal-5ddd4a62.woff2",
-  "assets/fonts/space-mono-normal-a32e02d8.woff2",
-  "assets/fonts/space-mono-normal-a92bcf81.woff2"
+  "assets/fonts/montserrat-normal-920711de.woff2",
+  "assets/fonts/montserrat-normal-6438d7b8.woff2"
 ];
 
 self.addEventListener("install", (e) => {

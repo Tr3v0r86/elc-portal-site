@@ -34,6 +34,8 @@ a:hover{color:var(--aubergine);}
 .tape{display:inline-block;font-family:var(--stencil);font-size:10px;letter-spacing:0.12em;
   text-transform:uppercase;color:var(--paper);background:var(--ink);padding:3px 10px 2px;transform:rotate(-1.2deg);}
 header .tape{margin-left:14px;margin-right:auto;flex:none;}
+/* v1.0 sticker removed 2026-12-03 (Trevor): the brand now pushes nav + settings right. */
+header .brand{margin-right:auto;}
 
 /* ---- header / nav ---- */
 header{position:sticky;top:0;z-index:50;height:var(--nav-h);display:flex;align-items:center;justify-content:space-between;

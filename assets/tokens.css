@@ -65,7 +65,8 @@
   /* --- fonts --- */
   --sans:"Inter Tight",-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
   --serif:"Newsreader","Times New Roman",Georgia,serif;
-  --mono:"Space Mono",ui-monospace,"SF Mono",Menlo,monospace;
+  /* ponytail: token keeps its old name; Montserrat replaced Space Mono 2026-12-03 (Trevor). Rename only if it ever confuses someone. */
+  --mono:"Montserrat",var(--sans);
   --wordmark:"Hanken Grotesk","Inter Tight",system-ui,sans-serif;
   --stencil:"Saira Stencil One",var(--mono);   /* tape chips (live markers) */
 
