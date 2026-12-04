@@ -317,40 +317,11 @@ URL:https://elcportal.elc.ac.th/calendar/
 DESCRIPTION:Details: https://elcportal.elc.ac.th/calendar/
 END:VEVENT
 BEGIN:VEVENT
-UID:20270426-new-families-and-the-purple-elephant-families-to-elc@portal.elc.ac.th
-DTSTAMP:20270426T000000Z
-DTSTART;VALUE=DATE:20270426
-DTEND;VALUE=DATE:20270427
-SUMMARY:New Families and The Purple Elephant Families to ELC\, Afternoon K1 session
-LOCATION:The City School
-URL:https://elcportal.elc.ac.th/calendar/
-DESCRIPTION:Details: https://elcportal.elc.ac.th/calendar/
-END:VEVENT
-BEGIN:VEVENT
 UID:20270504-coronation-day-holiday@portal.elc.ac.th
 DTSTAMP:20270504T000000Z
 DTSTART;VALUE=DATE:20270504
 DTEND;VALUE=DATE:20270505
 SUMMARY:Coronation Day Holiday
-URL:https://elcportal.elc.ac.th/calendar/
-DESCRIPTION:Details: https://elcportal.elc.ac.th/calendar/
-END:VEVENT
-BEGIN:VEVENT
-UID:20270510-new-families-and-the-purple-elephant-families-to-elc@portal.elc.ac.th
-DTSTAMP:20270510T000000Z
-DTSTART;VALUE=DATE:20270510
-DTEND;VALUE=DATE:20270511
-SUMMARY:New Families and The Purple Elephant Families to ELC\, Afternoon K1 session
-URL:https://elcportal.elc.ac.th/calendar/
-DESCRIPTION:Details: https://elcportal.elc.ac.th/calendar/
-END:VEVENT
-BEGIN:VEVENT
-UID:20270518-t1-family-tours-at-the-city-school@portal.elc.ac.th
-DTSTAMP:20270518T000000Z
-DTSTART;VALUE=DATE:20270518
-DTEND;VALUE=DATE:20270519
-SUMMARY:T1 Family Tours at The City School
-LOCATION:The City School
 URL:https://elcportal.elc.ac.th/calendar/
 DESCRIPTION:Details: https://elcportal.elc.ac.th/calendar/
 END:VEVENT

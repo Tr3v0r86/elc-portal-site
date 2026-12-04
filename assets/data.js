@@ -761,10 +761,8 @@ window.PORTAL = {
   // resurrects the hometime clocks gets generalised HERE before deploy. Held repo-side
   // deliberately while the events system builds out; Sarah has not been asked to hold
   // it at the sheet yet.
-  // PULL=1 REVIEW ALSO RE-APPLIES (0198, relay #148, Trevor 2026-10-17): the City row for
-  // 2027-05-20 Visakha Bucha is hand-edited from cat 'holiday' (key paints it "no school")
-  // to cat 'event' / aud 'parent', because City runs a normal day. The sheet still says
-  // holiday; a pull resurrects the contradiction until Sarah edits the sheet row.
+  // 0198 CLOSED 2026-12-03: the City sheet row (City School tab row 122) now says cat 'event' /
+  // aud 'parent' itself, so a pull keeps 2027-05-20 Visakha Bucha a normal school day. No hand fix.
   // BEGIN SHEET-OWNED: calendarEvents
   calendarEvents: [
     { date: '2026-07-29', cat: 'event', type: 'purple', aud: 'parent', until: '2026-08-07', nopage: true, ext: 'https://www.elc.ac.th/summer-school/', title: 'ELC Summer Festival of the Arts, Session 2', sub: 'A week of making and performing, to 7 Aug.' },
@@ -861,12 +859,10 @@ window.PORTAL = {
     { date: '2027-04-06', cat: 'holiday', type: 'purple', aud: 'holiday', nopage: true, title: 'Chakri Day Holiday', sub: '' },
     { date: '2027-04-13', cat: 'holiday', type: 'purple', aud: 'holiday', until: '2027-04-15', nopage: true, title: 'Thai New Year: Songkran', sub: 'to 15 Apr' },
     { date: '2027-04-26', cat: 'event', type: 'purple', aud: 'parent', until: '2027-04-29', nopage: true, title: 'Art From The Heart exhibition and fundraising week', sub: 'to 29 Apr' },
-    { date: '2027-04-26', cat: 'event', type: 'purple', aud: 'parent', nopage: true, title: 'New Families and The Purple Elephant Families to ELC', sub: '' },
     { date: '2027-05-03', cat: 'social', type: 'purple', aud: 'parent', nopage: true, comunita: true, title: 'Parent coffee morning', sub: '' },
     { date: '2027-05-04', cat: 'holiday', type: 'purple', aud: 'holiday', nopage: true, title: 'Coronation Day Holiday', sub: '' },
     { date: '2027-05-05', cat: 'workshop', type: 'purple', aud: 'parent', nopage: true, title: 'Little Steps, Big Futures: charting your child\'s K to 6 journey', sub: '' },
     { date: '2027-05-06', cat: 'workshop', type: 'purple', aud: 'parent', nopage: true, title: 'Little Steps, Big Futures: charting your child\'s K to 6 journey', sub: '' },
-    { date: '2027-05-10', cat: 'event', type: 'purple', aud: 'parent', nopage: true, title: 'New Families and The Purple Elephant Families to ELC', sub: 'Afternoon K1 session' },
     { date: '2027-05-20', cat: 'event', type: 'purple', aud: 'parent', nopage: true, title: 'Visakha Bucha Day : normal school day', sub: 'Normal school day' },
     { date: '2027-05-27', cat: 'event', type: 'purple', aud: 'child', nopage: true, title: 'Wan Wai Khru: Teacher\'s Appreciation Day', sub: '' },
     { date: '2027-06-03', cat: 'event', type: 'purple', aud: 'child', nopage: true, title: 'The Queen\'s Birthday: holiday', sub: 'Holiday' },
@@ -973,10 +969,7 @@ window.PORTAL = {
     { date: '2027-04-05', cat: 'holiday', type: 'purple', aud: 'holiday', until: '2027-04-16', nopage: true, pe: 'thonglor', title: 'Songkran Holiday', sub: 'to 16 Apr' },
     { date: '2027-04-06', cat: 'holiday', type: 'purple', aud: 'holiday', nopage: true, pe: 'thonglor', title: 'Chakri Day', sub: '' },
     { date: '2027-04-13', cat: 'holiday', type: 'purple', aud: 'holiday', until: '2027-04-15', nopage: true, pe: 'thonglor', title: 'Thai New Year: Songkran', sub: 'to 15 Apr' },
-    { date: '2027-04-26', cat: 'event', type: 'purple', aud: 'parent', nopage: true, venue: 'The City School', pe: 'thonglor', title: 'New Families and The Purple Elephant Families to ELC', sub: 'Afternoon K1 session' },
     { date: '2027-05-04', cat: 'holiday', type: 'purple', aud: 'holiday', nopage: true, pe: 'thonglor', title: 'Coronation Day Holiday', sub: '' },
-    { date: '2027-05-10', cat: 'event', type: 'purple', aud: 'parent', nopage: true, pe: 'thonglor', title: 'New Families and The Purple Elephant Families to ELC', sub: 'Afternoon K1 session' },
-    { date: '2027-05-18', cat: 'event', type: 'purple', aud: 'parent', nopage: true, venue: 'The City School', pe: 'thonglor', title: 'T1 Family Tours at The City School', sub: '' },
     { date: '2027-05-20', cat: 'holiday', type: 'purple', aud: 'holiday', nopage: true, pe: 'thonglor', title: 'Visakha Bucha Holiday', sub: '' },
     { date: '2027-06-03', cat: 'holiday', type: 'purple', aud: 'holiday', nopage: true, pe: 'thonglor', title: 'The Queen\'s Birthday', sub: 'No School' },
     { date: '2027-06-18', cat: 'event', type: 'gold', aud: 'child', nopage: true, time: '12 pm', pe: 'thonglor', title: 'Last day of School Year; Hometime 12 pm', sub: '' },

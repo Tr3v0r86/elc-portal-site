@@ -844,15 +844,6 @@ URL:https://elcportal.elc.ac.th/calendar/
 DESCRIPTION:Details: https://elcportal.elc.ac.th/calendar/
 END:VEVENT
 BEGIN:VEVENT
-UID:20270426-new-families-and-the-purple-elephant-families-to-elc@portal.elc.ac.th
-DTSTAMP:20270426T000000Z
-DTSTART;VALUE=DATE:20270426
-DTEND;VALUE=DATE:20270427
-SUMMARY:New Families and The Purple Elephant Families to ELC
-URL:https://elcportal.elc.ac.th/calendar/
-DESCRIPTION:Details: https://elcportal.elc.ac.th/calendar/
-END:VEVENT
-BEGIN:VEVENT
 UID:20270503-parent-coffee-morning@portal.elc.ac.th
 DTSTAMP:20270503T000000Z
 DTSTART;VALUE=DATE:20270503
@@ -885,15 +876,6 @@ DTSTAMP:20270506T000000Z
 DTSTART;VALUE=DATE:20270506
 DTEND;VALUE=DATE:20270507
 SUMMARY:Little Steps\, Big Futures: charting your child's K to 6 journey
-URL:https://elcportal.elc.ac.th/calendar/
-DESCRIPTION:Details: https://elcportal.elc.ac.th/calendar/
-END:VEVENT
-BEGIN:VEVENT
-UID:20270510-new-families-and-the-purple-elephant-families-to-elc@portal.elc.ac.th
-DTSTAMP:20270510T000000Z
-DTSTART;VALUE=DATE:20270510
-DTEND;VALUE=DATE:20270511
-SUMMARY:New Families and The Purple Elephant Families to ELC\, Afternoon K1 session
 URL:https://elcportal.elc.ac.th/calendar/
 DESCRIPTION:Details: https://elcportal.elc.ac.th/calendar/
 END:VEVENT
