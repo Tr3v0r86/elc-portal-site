@@ -1,6 +1,6 @@
 {
   "term": "Term 1",
-  "generated": "2026-12-04T03:36:09.889Z",
+  "generated": "2026-12-08T05:30:47.703Z",
   "events": [
     {
       "date": "2026-07-29",
@@ -202,6 +202,8 @@
       "type": "gold",
       "aud": "child",
       "ext": "https://form.jotform.com/262288919933473",
+      "time": "3:30 to 6 pm",
+      "venue": "Football Pitch",
       "title": "After school community football",
       "sub": ""
     },
@@ -403,6 +405,8 @@
       "cat": "event",
       "type": "purple",
       "aud": "parent",
+      "time": "8:30 to 9 am",
+      "venue": "Stage, Football Pitch",
       "title": "Y1 and Y2 Holiday Pageant",
       "sub": ""
     },
@@ -411,6 +415,8 @@
       "cat": "event",
       "type": "purple",
       "aud": "child",
+      "time": "8:45 to 9:30 am",
+      "venue": "Football Pitch",
       "title": "ELC Celebrates Loy Krathong",
       "sub": ""
     },
@@ -419,6 +425,8 @@
       "cat": "event",
       "type": "purple",
       "aud": "parent",
+      "time": "8:45 to 9:15 am",
+      "venue": "Stage, Football Pitch",
       "title": "K1 Holiday Pageant",
       "sub": ""
     },
@@ -427,6 +435,8 @@
       "cat": "event",
       "type": "purple",
       "aud": "parent",
+      "time": "8:30 to 9 am",
+      "venue": "Stage, Football Pitch",
       "title": "K2 Holiday Pageant",
       "sub": ""
     },
@@ -469,6 +479,8 @@
       "cat": "event",
       "type": "purple",
       "aud": "parent",
+      "time": "8:45 to 9:30 am",
+      "venue": "The Gardens",
       "title": "Rescheduled National Day Performance",
       "sub": "Friday"
     },
@@ -503,6 +515,8 @@
       "cat": "event",
       "type": "purple",
       "aud": "parent",
+      "time": "8:30 to 9 am",
+      "venue": "Stage, Football Pitch",
       "title": "Y3 to Y6 Holiday Choir Concert",
       "sub": ""
     },

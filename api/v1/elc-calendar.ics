@@ -169,9 +169,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:20260911-after-school-community-football@portal.elc.ac.th
 DTSTAMP:20260911T000000Z
-DTSTART;VALUE=DATE:20260911
-DTEND;VALUE=DATE:20260912
+DTSTART:20260911T083000Z
+DTEND:20260911T110000Z
 SUMMARY:After school community football
+LOCATION:Football Pitch
 URL:https://elcportal.elc.ac.th/community-football/
 DESCRIPTION:Details: https://elcportal.elc.ac.th/community-football/
 END:VEVENT
@@ -355,36 +356,40 @@ END:VEVENT
 BEGIN:VEVENT
 UID:20261123-y1-and-y2-holiday-pageant@portal.elc.ac.th
 DTSTAMP:20261123T000000Z
-DTSTART;VALUE=DATE:20261123
-DTEND;VALUE=DATE:20261124
+DTSTART:20261123T013000Z
+DTEND:20261123T020000Z
 SUMMARY:Y1 and Y2 Holiday Pageant
+LOCATION:Stage\, Football Pitch
 URL:https://elcportal.elc.ac.th/holiday-pageants/
 DESCRIPTION:Details: https://elcportal.elc.ac.th/holiday-pageants/
 END:VEVENT
 BEGIN:VEVENT
 UID:20261124-elc-celebrates-loy-krathong@portal.elc.ac.th
 DTSTAMP:20261124T000000Z
-DTSTART;VALUE=DATE:20261124
-DTEND;VALUE=DATE:20261125
+DTSTART:20261124T014500Z
+DTEND:20261124T023000Z
 SUMMARY:ELC Celebrates Loy Krathong
+LOCATION:Football Pitch
 URL:https://elcportal.elc.ac.th/loy-krathong/
 DESCRIPTION:Details: https://elcportal.elc.ac.th/loy-krathong/
 END:VEVENT
 BEGIN:VEVENT
 UID:20261126-k1-holiday-pageant@portal.elc.ac.th
 DTSTAMP:20261126T000000Z
-DTSTART;VALUE=DATE:20261126
-DTEND;VALUE=DATE:20261127
+DTSTART:20261126T014500Z
+DTEND:20261126T021500Z
 SUMMARY:K1 Holiday Pageant
+LOCATION:Stage\, Football Pitch
 URL:https://elcportal.elc.ac.th/holiday-pageants/
 DESCRIPTION:Details: https://elcportal.elc.ac.th/holiday-pageants/
 END:VEVENT
 BEGIN:VEVENT
 UID:20261127-k2-holiday-pageant@portal.elc.ac.th
 DTSTAMP:20261127T000000Z
-DTSTART;VALUE=DATE:20261127
-DTEND;VALUE=DATE:20261128
+DTSTART:20261127T013000Z
+DTEND:20261127T020000Z
 SUMMARY:K2 Holiday Pageant
+LOCATION:Stage\, Football Pitch
 URL:https://elcportal.elc.ac.th/holiday-pageants/
 DESCRIPTION:Details: https://elcportal.elc.ac.th/holiday-pageants/
 END:VEVENT
@@ -421,9 +426,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:20261204-rescheduled-national-day-performance@portal.elc.ac.th
 DTSTAMP:20261204T000000Z
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261205
+DTSTART:20261204T014500Z
+DTEND:20261204T023000Z
 SUMMARY:Rescheduled National Day Performance\, Friday
+LOCATION:The Gardens
 URL:https://elcportal.elc.ac.th/national-day/
 DESCRIPTION:Details: https://elcportal.elc.ac.th/national-day/
 END:VEVENT
@@ -457,9 +463,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:20261211-y3-to-y6-holiday-choir-concert@portal.elc.ac.th
 DTSTAMP:20261211T000000Z
-DTSTART;VALUE=DATE:20261211
-DTEND;VALUE=DATE:20261212
+DTSTART:20261211T013000Z
+DTEND:20261211T020000Z
 SUMMARY:Y3 to Y6 Holiday Choir Concert
+LOCATION:Stage\, Football Pitch
 URL:https://elcportal.elc.ac.th/holiday-pageants/
 DESCRIPTION:Details: https://elcportal.elc.ac.th/holiday-pageants/
 END:VEVENT
