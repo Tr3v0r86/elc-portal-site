@@ -837,6 +837,7 @@ window.PORTAL = {
     { date: '2027-02-02', cat: 'social', type: 'purple', aud: 'parent', href: 'project-learning-journeys/', title: 'Project Learning Journey: K2 and Year 1', sub: 'Izzy\'s and Meg\'s classes' },
     { date: '2027-02-03', cat: 'social', type: 'purple', aud: 'parent', href: 'project-learning-journeys/', title: 'Project Learning Journey: K2 and Year 5', sub: 'Nasreen\'s class and Clifford and Athena\'s class' },
     { date: '2027-02-04', cat: 'social', type: 'purple', aud: 'parent', href: 'project-learning-journeys/', title: 'Project Learning Journey: Year 1', sub: 'Tammy\'s class' },
+    { date: '2027-02-05', cat: 'event', type: 'purple', aud: 'child', href: 'carnival-of-cultures/', title: 'Carnival of Cultures', sub: 'Wonderings that changed the world' },
     { date: '2027-02-09', cat: 'social', type: 'purple', aud: 'parent', href: 'project-learning-journeys/', title: 'Project Learning Journey: Year 1 and Year 6', sub: 'Rin\'s class and Chrissy and Maddy\'s class' },
     { date: '2027-02-10', cat: 'social', type: 'purple', aud: 'parent', href: 'project-learning-journeys/', title: 'Project Learning Journey: K2', sub: 'Emilia\'s class' },
     { date: '2027-02-11', cat: 'social', type: 'purple', aud: 'parent', href: 'project-learning-journeys/', title: 'Project Learning Journey: Year 1', sub: 'Rowan\'s class' },

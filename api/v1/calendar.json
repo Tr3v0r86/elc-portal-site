@@ -1,6 +1,6 @@
 {
   "term": "Term 1",
-  "generated": "2026-12-08T05:30:47.703Z",
+  "generated": "2026-12-08T08:00:22.582Z",
   "events": [
     {
       "date": "2026-07-29",
@@ -730,6 +730,14 @@
       "aud": "parent",
       "title": "Project Learning Journey: Year 1",
       "sub": "Tammy's class"
+    },
+    {
+      "date": "2027-02-05",
+      "cat": "event",
+      "type": "purple",
+      "aud": "child",
+      "title": "Carnival of Cultures",
+      "sub": "Wonderings that changed the world"
     },
     {
       "date": "2027-02-09",

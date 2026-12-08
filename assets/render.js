@@ -277,8 +277,9 @@
     return new URL(rel || (ROOT + 'calendar/'), location.href).href;
   }
   // Clock times on an exported event (issue 0256). Mirrors feedVevent() in
-  // tools/build-api.mjs deliberately: the button a family taps and the feed their Google
-  // calendar subscribes to must describe the same event, or the two surfaces disagree.
+  // tools/build-api.mjs so the parser stays identical on both sides. Since 2026-12-08
+  // (issue 0299) no family-facing caller passes a time (see addBtns): buttons export
+  // all-day and only the staff feed is timed. The capability stays so reversing is one line.
   // A row goes timed only when `time` parses to BOTH a start and an end (Trevor,
   // 2026-09-16); a single time ("12 pm" on the last-day-of-term rows) is a hometime, not
   // a start, and stays all-day, as does any multi-day row.
@@ -408,8 +409,8 @@
   console.assert(toICS({ date: '2026-08-03', title: 'x', sub: '', until: '2026-08-07' }).indexOf('DTEND;VALUE=DATE:20260808') > -1, 'toICS: multi-day DTEND is until+1');
   console.assert(toICS({ date: '2026-08-03', title: 'x', sub: '' }).indexOf('URL:') > -1 && toICS({ date: '2026-08-03', title: 'x', sub: '' }).indexOf('DESCRIPTION:Details: ') > -1, 'toICS: carries event URL + description');
   console.assert(toICSAll([{ date: '2026-08-03', title: 'a', sub: '' }, { date: '2026-08-04', title: 'b', sub: '' }]).split('BEGIN:VEVENT').length === 3, 'toICSAll: two events, one calendar');
-  // Clock times (0256): the button and the feed must describe the same event, so these
-  // mirror the planted-row asserts in tools/build-api.mjs.
+  // Clock times (0256): these mirror the planted-row asserts in tools/build-api.mjs, so the
+  // parser kept here (unused by family buttons since 2026-12-08, 0299) cannot drift from the feed's.
   console.assert(toICS({ date: '2026-09-24', title: 'Open Evening', sub: '', time: '5:45 to 7:30 pm' }).indexOf('DTSTART:20260924T104500Z') > -1, 'toICS: timed start (17:45 Bangkok)');
   console.assert(toICS({ date: '2026-09-24', title: 'Open Evening', sub: '', time: '5:45 to 7:30 pm' }).indexOf('DTEND:20260924T123000Z') > -1, 'toICS: timed end');
   console.assert(toICS({ date: '2026-08-17', title: 'x', sub: '', time: '8:30 to 9:30 am' }).indexOf('DTSTART:20260817T013000Z') > -1, 'toICS: end meridiem inherited backwards');
