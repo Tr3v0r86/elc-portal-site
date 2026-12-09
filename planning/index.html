@@ -124,7 +124,19 @@
     margin-left:8px;vertical-align:1px;flex:none;}
   table.plan .coh{font-family:var(--mono);font-size:10.5px;font-weight:700;letter-spacing:0.06em;
     text-transform:uppercase;color:var(--gold-deep);margin-right:7px;}
+  /* Filter bar (issue 0301). */
+  .plan-filter{display:flex;flex-wrap:wrap;gap:12px 16px;align-items:flex-end;margin:0 0 16px;}
+  .plan-filter label{display:flex;flex-direction:column;gap:5px;font-family:var(--mono);font-size:10.5px;
+    font-weight:700;letter-spacing:0.14em;text-transform:uppercase;color:var(--muted);}
+  .plan-filter select,.plan-filter button{min-height:40px;border:1px solid var(--rule);background:var(--white);
+    color:var(--ink);font:inherit;font-size:14px;letter-spacing:normal;text-transform:none;padding:0 12px;}
+  .plan-filter button{cursor:pointer;color:var(--charcoal);}
+  .plan-filter select:focus-visible,.plan-filter button:focus-visible{outline:2px solid var(--purple);outline-offset:2px;}
+  .plan-filter button[hidden]{display:none;}
+  table.plan td.none{text-align:center;color:var(--muted);padding:26px 14px;}
   @media (max-width:700px){
+    .plan-filter label{flex:1 1 calc(50% - 8px);}
+    .plan-filter select{width:100%;}
     table.plan td.mo{font-size:16px;}
     .plan-scroll{border-left:none;border-right:none;}
   }
@@ -145,6 +157,14 @@
         <span><i class="aud child"></i>Children only</span>
       </p>
     </div>
+
+    <form class="plan-filter" id="plan-filter" onsubmit="return false">
+      <label for="f-month">Month<select id="f-month"><option value="">All months</option></select></label>
+      <label for="f-cat">Category<select id="f-cat"><option value="">All categories</option></select></label>
+      <label for="f-aud">Audience<select id="f-aud"><option value="">All audiences</option></select></label>
+      <label for="f-campus">Campus<select id="f-campus"><option value="">All campuses</option></select></label>
+      <button type="button" id="f-clear" hidden>Clear filters</button>
+    </form>
 
     <div class="plan-scroll">
       <table class="plan">
@@ -190,6 +210,7 @@
      SSOT on every load so planners never read a stale copy, and falls back to the data.js the
      site already carries when the sheet cannot be reached. Renders the office booking layout:
      month and campus as merged cells, one row per event.
+     Filters by month, category, audience and campus, with the view kept in the URL (issue 0301).
      ponytail: no build step, no framework, no dependency. */
   (function () {
     var PUB = "https://docs.google.com/spreadsheets/d/e/2PACX-1vS5w--GtvoorbsaHX70Oc6meI9c5uUFNtE8QNl0HsscNWrHYwlfGOOMRGvdQWY2UlDEbPxMheijG7zn/pub?single=true&output=csv&gid=";
@@ -313,6 +334,22 @@
       return td;
     }
 
+    /* Filter predicate (issue 0301). Empty value = no constraint. */
+    function matches(e, f) {
+      return (!f.month || e.date.slice(0, 7) === f.month) && (!f.cat || e.cat === f.cat) &&
+             (!f.aud || e.aud === f.aud) && (!f.campus || e.campus === f.campus);
+    }
+
+    var KEYS = ["month", "cat", "aud", "campus"];
+    var all = [], isLive = false;
+    function sel(k) { return document.getElementById("f-" + k); }
+    function current() {
+      var f = {};
+      KEYS.forEach(function (k) { f[k] = sel(k).value; });
+      return f;
+    }
+    function cap(v) { return v.charAt(0).toUpperCase() + v.slice(1); }
+
     function render(events, live) {
       var body = document.getElementById("plan-body");
       var meta = document.getElementById("plan-meta");
@@ -412,6 +449,12 @@
         }
       });
 
+      if (!body.children.length) {
+        var trN = document.createElement("tr");
+        cell(trN, "none", "No events match these filters.").colSpan = 8;
+        body.appendChild(trN);
+      }
+
       meta.textContent = "";
       function bit(text, cls) {
         var s = document.createElement("span");
@@ -419,12 +462,63 @@
         s.textContent = text;
         meta.appendChild(s);
       }
-      bit(shown + " events");
+      var f = current(), isF = KEYS.some(function (k) { return f[k]; });
+      var total = all.filter(function (e) { return e.cat !== "holiday"; }).length;
+      bit(isF ? shown + " of " + total + " events" : shown + " events");
       bit(order.length + " months");
       bit(unplanned + " with no planning tab", unplanned ? "warn" : "ok");
       bit(live ? "Read from the calendar sheet just now" : "Sheet unreachable: showing the copy this site was last built with",
           live ? "ok" : "warn");
     }
+
+    function addOpts(k, opts) {
+      opts.forEach(function (o) {
+        var op = document.createElement("option");
+        op.value = o[0];
+        op.textContent = o[1];
+        sel(k).appendChild(op);
+      });
+    }
+    function distinct(fn) {
+      var seen = {};
+      all.forEach(function (e) { var v = fn(e); if (v) seen[v] = 1; });
+      return Object.keys(seen).sort();
+    }
+
+    function apply() {
+      var f = current(), q = [];
+      KEYS.forEach(function (k) { if (f[k]) q.push(k + "=" + encodeURIComponent(f[k])); });
+      history.replaceState(null, "", location.pathname + (q.length ? "?" + q.join("&") : ""));
+      document.getElementById("f-clear").hidden = !q.length;
+      render(all.filter(function (e) { return matches(e, f); }), isLive);
+    }
+
+    function init(events, live) {
+      all = events;
+      isLive = live;
+      addOpts("month", distinct(function (e) { return e.date.slice(0, 7); }).map(function (m) {
+        return [m, MONTHS[+m.slice(5) - 1] + " " + m.slice(0, 4)];
+      }));
+      addOpts("cat", distinct(function (e) { return e.cat; }).map(function (c) {
+        return [c, c === "holiday" ? "School closed" : cap(c)];
+      }));
+      addOpts("aud", distinct(function (e) { return e.aud; }).map(function (a) {
+        return [a, a === "parent" ? "Parents" : a === "child" ? "Children" : cap(a)];
+      }));
+      addOpts("campus", CAMPUS.map(function (c) { return [c.key, c.label]; }));
+      var p = new URLSearchParams(location.search);
+      KEYS.forEach(function (k) {
+        var v = p.get(k), el = sel(k);
+        if (v && Array.prototype.some.call(el.options, function (o) { return o.value === v; })) el.value = v;
+      });
+      apply();
+    }
+
+    KEYS.forEach(function (k) { sel(k).addEventListener("change", apply); });
+    document.getElementById("f-clear").addEventListener("click", function () {
+      KEYS.forEach(function (k) { sel(k).value = ""; });
+      apply();
+    });
 
     Promise.all(CAMPUS.map(function (c) {
       return fetch(PUB + c.gid).then(function (r) {
@@ -432,9 +526,9 @@
         return r.text();
       }).then(function (t) { return fromCsv(t, c.key); });
     })).then(function (sets) {
-      render(sets.reduce(function (a, b) { return a.concat(b); }, []), true);
+      init(sets.reduce(function (a, b) { return a.concat(b); }, []), true);
     }).catch(function () {
-      render(fromData(), false);
+      init(fromData(), false);
     });
   })();
   </script>
