@@ -1,6 +1,6 @@
 {
   "term": "Term 1",
-  "generated": "2026-12-09T07:06:00.104Z",
+  "generated": "2026-12-10T07:55:25.281Z",
   "events": [
     {
       "date": "2026-07-29",
@@ -845,6 +845,17 @@
       "aud": "parent",
       "time": "8:15 am to 12 pm",
       "title": "Open House at The City School",
+      "sub": ""
+    },
+    {
+      "date": "2027-03-17",
+      "cat": "workshop",
+      "type": "purple",
+      "aud": "parent",
+      "until": "2027-03-19",
+      "nopage": true,
+      "comunita": true,
+      "title": "Books @53 Book Fair",
       "sub": ""
     },
     {

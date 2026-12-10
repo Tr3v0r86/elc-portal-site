@@ -770,6 +770,15 @@ URL:https://elcportal.elc.ac.th/open-house/
 DESCRIPTION:Details: https://elcportal.elc.ac.th/open-house/
 END:VEVENT
 BEGIN:VEVENT
+UID:20270317-books-53-book-fair@portal.elc.ac.th
+DTSTAMP:20270317T000000Z
+DTSTART;VALUE=DATE:20270317
+DTEND;VALUE=DATE:20270320
+SUMMARY:Books @53 Book Fair
+URL:https://elcportal.elc.ac.th/calendar/
+DESCRIPTION:Details: https://elcportal.elc.ac.th/calendar/
+END:VEVENT
+BEGIN:VEVENT
 UID:20270317-bookworm-foundation-visit@portal.elc.ac.th
 DTSTAMP:20270317T000000Z
 DTSTART;VALUE=DATE:20270317
