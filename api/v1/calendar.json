@@ -1,6 +1,6 @@
 {
   "term": "Term 1",
-  "generated": "2026-12-10T07:55:25.281Z",
+  "generated": "2026-12-14T10:07:14.376Z",
   "events": [
     {
       "date": "2026-07-29",
@@ -622,12 +622,23 @@
       "sub": ""
     },
     {
-      "date": "2027-01-15",
+      "date": "2027-01-14",
       "cat": "athletics",
       "type": "purple",
       "aud": "child",
       "title": "Y2 to Y6 Fun Field Day",
       "sub": ""
+    },
+    {
+      "date": "2027-01-15",
+      "cat": "workshop",
+      "type": "purple",
+      "aud": "parent",
+      "ext": "https://form.jotform.com/263470671732459",
+      "time": "8:15 to 9:30 am",
+      "venue": "Atelier of Future Artisans (Rebecca's Atelier)",
+      "title": "Y1 and Y2 Physics of Light Atelier Experience",
+      "sub": "A hands-on morning for Y1 and Y2 parents, exploring how children learn about light. Places limited to 20."
     },
     {
       "date": "2027-01-18",

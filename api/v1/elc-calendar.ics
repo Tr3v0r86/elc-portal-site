@@ -535,13 +535,23 @@ URL:https://elcportal.elc.ac.th/calendar/
 DESCRIPTION:Details: https://elcportal.elc.ac.th/calendar/
 END:VEVENT
 BEGIN:VEVENT
-UID:20270115-y2-to-y6-fun-field-day@portal.elc.ac.th
-DTSTAMP:20270115T000000Z
-DTSTART;VALUE=DATE:20270115
-DTEND;VALUE=DATE:20270116
+UID:20270114-y2-to-y6-fun-field-day@portal.elc.ac.th
+DTSTAMP:20270114T000000Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
 SUMMARY:Y2 to Y6 Fun Field Day
 URL:https://elcportal.elc.ac.th/fun-field-day/
 DESCRIPTION:Details: https://elcportal.elc.ac.th/fun-field-day/
+END:VEVENT
+BEGIN:VEVENT
+UID:20270115-y1-and-y2-physics-of-light-atelier-experience@portal.elc.ac.th
+DTSTAMP:20270115T000000Z
+DTSTART:20270115T011500Z
+DTEND:20270115T023000Z
+SUMMARY:Y1 and Y2 Physics of Light Atelier Experience\, A hands-on morning for Y1 and Y2 parents\, exploring how children learn about light. Places limited to 20.
+LOCATION:Atelier of Future Artisans (Rebecca's Atelier)
+URL:https://elcportal.elc.ac.th/community/
+DESCRIPTION:Details: https://elcportal.elc.ac.th/community/
 END:VEVENT
 BEGIN:VEVENT
 UID:20270118-parent-coffee-morning@portal.elc.ac.th
