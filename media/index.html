@@ -94,7 +94,8 @@
     main[data-page="media"] .m-portrait .m-poster{object-position:center 35%;}
     main[data-page="media"] .m-scrim{position:absolute;inset:0;background:linear-gradient(to top,var(--panel),transparent 65%);}
     main[data-page="media"] .m-plate-title,main[data-page="media"] .m-year,main[data-page="media"] .m-play{z-index:1;}
-    main[data-page="media"] .m-grid{display:grid;grid-template-columns:1fr;gap:20px;list-style:none;}
+    main[data-page="media"] .m-grid{display:flex;align-items:flex-start;gap:20px;}
+    main[data-page="media"] .m-col{flex:1 1 0;min-width:0;display:flex;flex-direction:column;gap:20px;list-style:none;}
     main[data-page="media"] .m-lead{margin-bottom:20px;}
     main[data-page="media"] .m-card{display:block;width:100%;text-align:left;font:inherit;padding:0;cursor:pointer;color:var(--ink);overflow:hidden;}
     main[data-page="media"] .m-card:hover,main[data-page="media"] .m-card[aria-current="true"]{border-color:var(--purple);}
@@ -109,7 +110,6 @@
     main[data-page="media"] .m-card-blurb{display:block;font-size:15px;font-weight:300;line-height:1.55;color:var(--charcoal);}
     main[data-page="media"] .m-empty{font-size:17px;font-weight:300;color:var(--charcoal);max-width:56ch;}
     main[data-page="media"] .m-foot{margin-top:36px;}
-    @media(min-width:640px){main[data-page="media"] .m-grid{grid-template-columns:repeat(2,minmax(0,1fr));}}
     @media(min-width:980px){
       main[data-page="media"] .m-lead .m-card:not(.m-portrait){display:grid;grid-template-columns:62% 1fr;align-items:start;}
       main[data-page="media"] .m-lead .m-card-body{padding:32px;}
@@ -194,6 +194,7 @@
   var $ = function(id){ return document.getElementById(id); };
   var tabsEl = $("tabs"), panel = $("panel"), player = $("player"), frame = $("frame");
   var centre = centreFromStorage(), current = centre, openId = null;
+  var wide = window.matchMedia("(min-width: 640px)");
 
   /* Same read as site/assets/settings.js load(): JSON in localStorage "elcp:settings", campus
      checked against the three known keys, City when missing or unreadable. Read only, never written. */
@@ -252,7 +253,16 @@
     panel.setAttribute("aria-labelledby", "tab-" + current);
     if (!films.length) { panel.innerHTML = '<p class="m-empty">' + EMPTY + "</p>"; return; }
     var html = '<div class="m-lead">' + card(films[0], true) + "</div>";
-    if (films.length > 1) html += '<ul class="m-grid">' + films.slice(1).map(function(f){ return "<li>" + card(f, false) + "</li>"; }).join("") + "</ul>";
+    if (films.length > 1) {
+      var cols = [[], []], h = [0, 0], two = wide.matches;
+      films.slice(1).forEach(function(f){
+        var k = two && h[1] < h[0] ? 1 : 0;
+        cols[k].push(f); h[k] += f.shape === "portrait" ? 2 : 1;
+      });
+      html += '<div class="m-grid">' + cols.filter(function(c){ return c.length; }).map(function(c){
+        return '<ul class="m-col">' + c.map(function(f){ return "<li>" + card(f, false) + "</li>"; }).join("") + "</ul>";
+      }).join("") + "</div>";
+    }
     panel.innerHTML = html;
   }
   panel.addEventListener("click", function(ev){
@@ -302,6 +312,7 @@
   });
 
   buildTabs(); renderPanel();
+  if (wide.addEventListener) wide.addEventListener("change", renderPanel);
   function fromHash(){
     var m = /^#film=([\w-]+)$/.exec(location.hash);
     if (!m) return;
