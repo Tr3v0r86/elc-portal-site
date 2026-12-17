@@ -1,6 +1,6 @@
 {
   "term": "Term 1",
-  "generated": "2026-12-17T01:46:27.952Z",
+  "generated": "2026-12-17T02:24:39.071Z",
   "events": [
     {
       "date": "2026-07-29",
@@ -803,6 +803,16 @@
       "type": "purple",
       "aud": "parent",
       "nopage": true,
+      "time": "10 to 11:30 am",
+      "title": "Dove parent workshop",
+      "sub": "For Dove families"
+    },
+    {
+      "date": "2027-02-17",
+      "cat": "workshop",
+      "type": "purple",
+      "aud": "parent",
+      "nopage": true,
       "comunita": true,
       "title": "Parent Workshop: Writing in K1 and K2",
       "sub": "For K1 and K2 families"
@@ -835,6 +845,15 @@
       "nopage": true,
       "title": "Holiday: ELC February mid-term break",
       "sub": "to 26 Feb"
+    },
+    {
+      "date": "2027-02-22",
+      "cat": "holiday",
+      "type": "purple",
+      "aud": "holiday",
+      "nopage": true,
+      "title": "Makha Bucha Day",
+      "sub": "Substitution holiday, during the February break"
     },
     {
       "date": "2027-03-01",
@@ -1030,6 +1049,62 @@
       "sub": ""
     },
     {
+      "date": "2027-05-07",
+      "cat": "social",
+      "type": "purple",
+      "aud": "parent",
+      "title": "Project Learning Journey: K1",
+      "sub": "Rae's class"
+    },
+    {
+      "date": "2027-05-11",
+      "cat": "social",
+      "type": "purple",
+      "aud": "parent",
+      "title": "Project Learning Journey: K1 and Year 3",
+      "sub": "Katie's and Sophie's classes"
+    },
+    {
+      "date": "2027-05-12",
+      "cat": "social",
+      "type": "purple",
+      "aud": "parent",
+      "title": "Project Learning Journey: K1",
+      "sub": "Sinead's class"
+    },
+    {
+      "date": "2027-05-13",
+      "cat": "social",
+      "type": "purple",
+      "aud": "parent",
+      "title": "Project Learning Journey: Year 3",
+      "sub": "Keyyona's class"
+    },
+    {
+      "date": "2027-05-18",
+      "cat": "social",
+      "type": "purple",
+      "aud": "parent",
+      "title": "Project Learning Journey: K1 and Year 4",
+      "sub": "Bee's and Carl's classes"
+    },
+    {
+      "date": "2027-05-19",
+      "cat": "social",
+      "type": "purple",
+      "aud": "parent",
+      "title": "Project Learning Journey: K1 and Year 1",
+      "sub": "Sarah's and Rin's classes"
+    },
+    {
+      "date": "2027-05-20",
+      "cat": "social",
+      "type": "purple",
+      "aud": "parent",
+      "title": "Project Learning Journey: Year 1 and Year 4",
+      "sub": "Rowan's and Lauren's classes"
+    },
+    {
       "date": "2027-05-20",
       "cat": "event",
       "type": "purple",
@@ -1037,6 +1112,22 @@
       "nopage": true,
       "title": "Visakha Bucha Day : normal school day",
       "sub": "Normal school day"
+    },
+    {
+      "date": "2027-05-25",
+      "cat": "social",
+      "type": "purple",
+      "aud": "parent",
+      "title": "Project Learning Journey: K2 and Year 1",
+      "sub": "Izzy's and Meg's classes"
+    },
+    {
+      "date": "2027-05-26",
+      "cat": "social",
+      "type": "purple",
+      "aud": "parent",
+      "title": "Project Learning Journey: K2 and Year 1",
+      "sub": "Nasreen's and Tammy's classes"
     },
     {
       "date": "2027-05-27",
@@ -1048,13 +1139,45 @@
       "sub": ""
     },
     {
-      "date": "2027-06-03",
-      "cat": "event",
+      "date": "2027-05-28",
+      "cat": "social",
       "type": "purple",
-      "aud": "child",
+      "aud": "parent",
+      "title": "Project Learning Journey: Year 5",
+      "sub": "Clifford and Athena's class"
+    },
+    {
+      "date": "2027-06-01",
+      "cat": "social",
+      "type": "purple",
+      "aud": "parent",
+      "title": "Project Learning Journey: K2 and Year 2",
+      "sub": "Kelly's and Kobus's classes"
+    },
+    {
+      "date": "2027-06-02",
+      "cat": "social",
+      "type": "purple",
+      "aud": "parent",
+      "title": "Project Learning Journey: K2 and Year 2",
+      "sub": "Jess's and Eric's classes"
+    },
+    {
+      "date": "2027-06-03",
+      "cat": "holiday",
+      "type": "purple",
+      "aud": "holiday",
       "nopage": true,
-      "title": "The Queen's Birthday: holiday",
-      "sub": "Holiday"
+      "title": "The Queen's Birthday",
+      "sub": "No school"
+    },
+    {
+      "date": "2027-06-04",
+      "cat": "social",
+      "type": "purple",
+      "aud": "parent",
+      "title": "Project Learning Journey: Year 2",
+      "sub": "Julie's class"
     },
     {
       "date": "2027-06-07",
@@ -1065,6 +1188,14 @@
       "comunita": true,
       "title": "Parent coffee morning",
       "sub": ""
+    },
+    {
+      "date": "2027-06-08",
+      "cat": "social",
+      "type": "purple",
+      "aud": "parent",
+      "title": "Project Learning Journey: K2 and Year 6",
+      "sub": "Emilia's class and Chrissy and Maddy's class"
     },
     {
       "date": "2027-06-18",

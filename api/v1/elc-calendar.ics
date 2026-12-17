@@ -718,6 +718,15 @@ URL:https://elcportal.elc.ac.th/calendar/
 DESCRIPTION:Details: https://elcportal.elc.ac.th/calendar/
 END:VEVENT
 BEGIN:VEVENT
+UID:20270217-dove-parent-workshop@portal.elc.ac.th
+DTSTAMP:20270217T000000Z
+DTSTART:20270217T030000Z
+DTEND:20270217T043000Z
+SUMMARY:Dove parent workshop\, For Dove families
+URL:https://elcportal.elc.ac.th/calendar/
+DESCRIPTION:Details: https://elcportal.elc.ac.th/calendar/
+END:VEVENT
+BEGIN:VEVENT
 UID:20270217-parent-workshop-writing-in-k1-and-k2@portal.elc.ac.th
 DTSTAMP:20270217T000000Z
 DTSTART;VALUE=DATE:20270217
@@ -750,6 +759,15 @@ DTSTAMP:20270222T000000Z
 DTSTART;VALUE=DATE:20270222
 DTEND;VALUE=DATE:20270227
 SUMMARY:Holiday: ELC February mid-term break\, to 26 Feb
+URL:https://elcportal.elc.ac.th/calendar/
+DESCRIPTION:Details: https://elcportal.elc.ac.th/calendar/
+END:VEVENT
+BEGIN:VEVENT
+UID:20270222-makha-bucha-day@portal.elc.ac.th
+DTSTAMP:20270222T000000Z
+DTSTART;VALUE=DATE:20270222
+DTEND;VALUE=DATE:20270223
+SUMMARY:Makha Bucha Day\, Substitution holiday\, during the February break
 URL:https://elcportal.elc.ac.th/calendar/
 DESCRIPTION:Details: https://elcportal.elc.ac.th/calendar/
 END:VEVENT
@@ -935,6 +953,69 @@ URL:https://elcportal.elc.ac.th/calendar/
 DESCRIPTION:Details: https://elcportal.elc.ac.th/calendar/
 END:VEVENT
 BEGIN:VEVENT
+UID:20270507-project-learning-journey-k1@portal.elc.ac.th
+DTSTAMP:20270507T000000Z
+DTSTART;VALUE=DATE:20270507
+DTEND;VALUE=DATE:20270508
+SUMMARY:Project Learning Journey: K1\, Rae's class
+URL:https://elcportal.elc.ac.th/project-learning-journeys/
+DESCRIPTION:Details: https://elcportal.elc.ac.th/project-learning-journeys/
+END:VEVENT
+BEGIN:VEVENT
+UID:20270511-project-learning-journey-k1-and-year-3@portal.elc.ac.th
+DTSTAMP:20270511T000000Z
+DTSTART;VALUE=DATE:20270511
+DTEND;VALUE=DATE:20270512
+SUMMARY:Project Learning Journey: K1 and Year 3\, Katie's and Sophie's classes
+URL:https://elcportal.elc.ac.th/project-learning-journeys/
+DESCRIPTION:Details: https://elcportal.elc.ac.th/project-learning-journeys/
+END:VEVENT
+BEGIN:VEVENT
+UID:20270512-project-learning-journey-k1@portal.elc.ac.th
+DTSTAMP:20270512T000000Z
+DTSTART;VALUE=DATE:20270512
+DTEND;VALUE=DATE:20270513
+SUMMARY:Project Learning Journey: K1\, Sinead's class
+URL:https://elcportal.elc.ac.th/project-learning-journeys/
+DESCRIPTION:Details: https://elcportal.elc.ac.th/project-learning-journeys/
+END:VEVENT
+BEGIN:VEVENT
+UID:20270513-project-learning-journey-year-3@portal.elc.ac.th
+DTSTAMP:20270513T000000Z
+DTSTART;VALUE=DATE:20270513
+DTEND;VALUE=DATE:20270514
+SUMMARY:Project Learning Journey: Year 3\, Keyyona's class
+URL:https://elcportal.elc.ac.th/project-learning-journeys/
+DESCRIPTION:Details: https://elcportal.elc.ac.th/project-learning-journeys/
+END:VEVENT
+BEGIN:VEVENT
+UID:20270518-project-learning-journey-k1-and-year-4@portal.elc.ac.th
+DTSTAMP:20270518T000000Z
+DTSTART;VALUE=DATE:20270518
+DTEND;VALUE=DATE:20270519
+SUMMARY:Project Learning Journey: K1 and Year 4\, Bee's and Carl's classes
+URL:https://elcportal.elc.ac.th/project-learning-journeys/
+DESCRIPTION:Details: https://elcportal.elc.ac.th/project-learning-journeys/
+END:VEVENT
+BEGIN:VEVENT
+UID:20270519-project-learning-journey-k1-and-year-1@portal.elc.ac.th
+DTSTAMP:20270519T000000Z
+DTSTART;VALUE=DATE:20270519
+DTEND;VALUE=DATE:20270520
+SUMMARY:Project Learning Journey: K1 and Year 1\, Sarah's and Rin's classes
+URL:https://elcportal.elc.ac.th/project-learning-journeys/
+DESCRIPTION:Details: https://elcportal.elc.ac.th/project-learning-journeys/
+END:VEVENT
+BEGIN:VEVENT
+UID:20270520-project-learning-journey-year-1-and-year-4@portal.elc.ac.th
+DTSTAMP:20270520T000000Z
+DTSTART;VALUE=DATE:20270520
+DTEND;VALUE=DATE:20270521
+SUMMARY:Project Learning Journey: Year 1 and Year 4\, Rowan's and Lauren's classes
+URL:https://elcportal.elc.ac.th/project-learning-journeys/
+DESCRIPTION:Details: https://elcportal.elc.ac.th/project-learning-journeys/
+END:VEVENT
+BEGIN:VEVENT
 UID:20270520-visakha-bucha-day-normal-school-day@portal.elc.ac.th
 DTSTAMP:20270520T000000Z
 DTSTART;VALUE=DATE:20270520
@@ -942,6 +1023,24 @@ DTEND;VALUE=DATE:20270521
 SUMMARY:Visakha Bucha Day : normal school day\, Normal school day
 URL:https://elcportal.elc.ac.th/calendar/
 DESCRIPTION:Details: https://elcportal.elc.ac.th/calendar/
+END:VEVENT
+BEGIN:VEVENT
+UID:20270525-project-learning-journey-k2-and-year-1@portal.elc.ac.th
+DTSTAMP:20270525T000000Z
+DTSTART;VALUE=DATE:20270525
+DTEND;VALUE=DATE:20270526
+SUMMARY:Project Learning Journey: K2 and Year 1\, Izzy's and Meg's classes
+URL:https://elcportal.elc.ac.th/project-learning-journeys/
+DESCRIPTION:Details: https://elcportal.elc.ac.th/project-learning-journeys/
+END:VEVENT
+BEGIN:VEVENT
+UID:20270526-project-learning-journey-k2-and-year-1@portal.elc.ac.th
+DTSTAMP:20270526T000000Z
+DTSTART;VALUE=DATE:20270526
+DTEND;VALUE=DATE:20270527
+SUMMARY:Project Learning Journey: K2 and Year 1\, Nasreen's and Tammy's classes
+URL:https://elcportal.elc.ac.th/project-learning-journeys/
+DESCRIPTION:Details: https://elcportal.elc.ac.th/project-learning-journeys/
 END:VEVENT
 BEGIN:VEVENT
 UID:20270527-wan-wai-khru-teacher-s-appreciation-day@portal.elc.ac.th
@@ -953,13 +1052,49 @@ URL:https://elcportal.elc.ac.th/calendar/
 DESCRIPTION:Details: https://elcportal.elc.ac.th/calendar/
 END:VEVENT
 BEGIN:VEVENT
-UID:20270603-the-queen-s-birthday-holiday@portal.elc.ac.th
+UID:20270528-project-learning-journey-year-5@portal.elc.ac.th
+DTSTAMP:20270528T000000Z
+DTSTART;VALUE=DATE:20270528
+DTEND;VALUE=DATE:20270529
+SUMMARY:Project Learning Journey: Year 5\, Clifford and Athena's class
+URL:https://elcportal.elc.ac.th/project-learning-journeys/
+DESCRIPTION:Details: https://elcportal.elc.ac.th/project-learning-journeys/
+END:VEVENT
+BEGIN:VEVENT
+UID:20270601-project-learning-journey-k2-and-year-2@portal.elc.ac.th
+DTSTAMP:20270601T000000Z
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270602
+SUMMARY:Project Learning Journey: K2 and Year 2\, Kelly's and Kobus's classes
+URL:https://elcportal.elc.ac.th/project-learning-journeys/
+DESCRIPTION:Details: https://elcportal.elc.ac.th/project-learning-journeys/
+END:VEVENT
+BEGIN:VEVENT
+UID:20270602-project-learning-journey-k2-and-year-2@portal.elc.ac.th
+DTSTAMP:20270602T000000Z
+DTSTART;VALUE=DATE:20270602
+DTEND;VALUE=DATE:20270603
+SUMMARY:Project Learning Journey: K2 and Year 2\, Jess's and Eric's classes
+URL:https://elcportal.elc.ac.th/project-learning-journeys/
+DESCRIPTION:Details: https://elcportal.elc.ac.th/project-learning-journeys/
+END:VEVENT
+BEGIN:VEVENT
+UID:20270603-the-queen-s-birthday@portal.elc.ac.th
 DTSTAMP:20270603T000000Z
 DTSTART;VALUE=DATE:20270603
 DTEND;VALUE=DATE:20270604
-SUMMARY:The Queen's Birthday: holiday\, Holiday
+SUMMARY:The Queen's Birthday\, No school
 URL:https://elcportal.elc.ac.th/calendar/
 DESCRIPTION:Details: https://elcportal.elc.ac.th/calendar/
+END:VEVENT
+BEGIN:VEVENT
+UID:20270604-project-learning-journey-year-2@portal.elc.ac.th
+DTSTAMP:20270604T000000Z
+DTSTART;VALUE=DATE:20270604
+DTEND;VALUE=DATE:20270605
+SUMMARY:Project Learning Journey: Year 2\, Julie's class
+URL:https://elcportal.elc.ac.th/project-learning-journeys/
+DESCRIPTION:Details: https://elcportal.elc.ac.th/project-learning-journeys/
 END:VEVENT
 BEGIN:VEVENT
 UID:20270607-parent-coffee-morning@portal.elc.ac.th
@@ -969,6 +1104,15 @@ DTEND;VALUE=DATE:20270608
 SUMMARY:Parent coffee morning
 URL:https://elcportal.elc.ac.th/calendar/
 DESCRIPTION:Details: https://elcportal.elc.ac.th/calendar/
+END:VEVENT
+BEGIN:VEVENT
+UID:20270608-project-learning-journey-k2-and-year-6@portal.elc.ac.th
+DTSTAMP:20270608T000000Z
+DTSTART;VALUE=DATE:20270608
+DTEND;VALUE=DATE:20270609
+SUMMARY:Project Learning Journey: K2 and Year 6\, Emilia's class and Chrissy and Maddy's class
+URL:https://elcportal.elc.ac.th/project-learning-journeys/
+DESCRIPTION:Details: https://elcportal.elc.ac.th/project-learning-journeys/
 END:VEVENT
 BEGIN:VEVENT
 UID:20270618-last-day-of-the-school-year@portal.elc.ac.th
