@@ -1,6 +1,6 @@
 {
   "term": "Term 1",
-  "generated": "2026-12-16T06:02:39.437Z",
+  "generated": "2026-12-17T01:46:27.952Z",
   "events": [
     {
       "date": "2026-07-29",
@@ -747,8 +747,19 @@
       "cat": "event",
       "type": "purple",
       "aud": "child",
+      "venue": "The City School",
       "title": "Carnival of Cultures",
       "sub": "Wonderings that changed the world"
+    },
+    {
+      "date": "2027-02-08",
+      "cat": "workshop",
+      "type": "purple",
+      "aud": "parent",
+      "nopage": true,
+      "comunita": true,
+      "title": "Parent Workshop: Supporting Behaviours",
+      "sub": ""
     },
     {
       "date": "2027-02-09",
@@ -775,30 +786,6 @@
       "sub": "Rowan's class"
     },
     {
-      "date": "2027-02-11",
-      "cat": "workshop",
-      "type": "purple",
-      "aud": "parent",
-      "title": "Project Through the Years at ELC",
-      "sub": ""
-    },
-    {
-      "date": "2027-02-12",
-      "cat": "workshop",
-      "type": "purple",
-      "aud": "parent",
-      "title": "Project Through the Years at ELC",
-      "sub": ""
-    },
-    {
-      "date": "2027-02-12",
-      "cat": "workshop",
-      "type": "purple",
-      "aud": "parent",
-      "title": "Project in Kindergarten",
-      "sub": ""
-    },
-    {
       "date": "2027-02-15",
       "cat": "event",
       "type": "purple",
@@ -809,6 +796,26 @@
       "comunita": true,
       "title": "The Purple Elephant's Atelier Experiences at The City School",
       "sub": ""
+    },
+    {
+      "date": "2027-02-17",
+      "cat": "workshop",
+      "type": "purple",
+      "aud": "parent",
+      "nopage": true,
+      "comunita": true,
+      "title": "Parent Workshop: Writing in K1 and K2",
+      "sub": "For K1 and K2 families"
+    },
+    {
+      "date": "2027-02-18",
+      "cat": "workshop",
+      "type": "purple",
+      "aud": "parent",
+      "nopage": true,
+      "comunita": true,
+      "title": "Parent Workshop: Writing in Y1 to Y3",
+      "sub": "For Y1 to Y3 families"
     },
     {
       "date": "2027-02-19",
@@ -831,13 +838,24 @@
     },
     {
       "date": "2027-03-01",
+      "cat": "event",
+      "type": "purple",
+      "aud": "parent",
+      "until": "2027-04-02",
+      "nopage": true,
+      "venue": "The City School",
+      "title": "Festival of Children's Literature",
+      "sub": "A month celebrating reading across the school"
+    },
+    {
+      "date": "2027-03-01",
       "cat": "social",
       "type": "purple",
       "aud": "parent",
       "nopage": true,
       "comunita": true,
-      "title": "Parent coffee morning",
-      "sub": ""
+      "title": "Parent coffee morning: Navigating the AI Terrain",
+      "sub": "With Trevor and Katie"
     },
     {
       "date": "2027-03-04",
@@ -924,6 +942,16 @@
       "sub": ""
     },
     {
+      "date": "2027-04-01",
+      "cat": "workshop",
+      "type": "purple",
+      "aud": "parent",
+      "nopage": true,
+      "comunita": true,
+      "title": "Beyond the Answer: Making Sense of Maths",
+      "sub": "A parent workshop for Y1 to Y6 families"
+    },
+    {
       "date": "2027-04-05",
       "cat": "holiday",
       "type": "purple",
@@ -953,6 +981,16 @@
       "sub": "to 15 Apr"
     },
     {
+      "date": "2027-04-22",
+      "cat": "workshop",
+      "type": "purple",
+      "aud": "parent",
+      "nopage": true,
+      "comunita": true,
+      "title": "Parent Workshop: Word Inquiry",
+      "sub": "Open to all families"
+    },
+    {
       "date": "2027-04-26",
       "cat": "event",
       "type": "purple",
@@ -961,6 +999,16 @@
       "nopage": true,
       "title": "Art From The Heart exhibition and fundraising week",
       "sub": "to 29 Apr"
+    },
+    {
+      "date": "2027-04-26",
+      "cat": "event",
+      "type": "purple",
+      "aud": "child",
+      "until": "2027-04-28",
+      "nopage": true,
+      "title": "K2 visits Year 1",
+      "sub": "K2 children tour the Year 1 classrooms, 26 to 28 Apr"
     },
     {
       "date": "2027-05-03",
@@ -979,24 +1027,6 @@
       "aud": "holiday",
       "nopage": true,
       "title": "Coronation Day Holiday",
-      "sub": ""
-    },
-    {
-      "date": "2027-05-05",
-      "cat": "workshop",
-      "type": "purple",
-      "aud": "parent",
-      "nopage": true,
-      "title": "Little Steps, Big Futures: charting your child's K to 6 journey",
-      "sub": ""
-    },
-    {
-      "date": "2027-05-06",
-      "cat": "workshop",
-      "type": "purple",
-      "aud": "parent",
-      "nopage": true,
-      "title": "Little Steps, Big Futures: charting your child's K to 6 journey",
       "sub": ""
     },
     {

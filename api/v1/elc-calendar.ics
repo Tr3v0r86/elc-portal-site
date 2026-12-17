@@ -667,8 +667,18 @@ DTSTAMP:20270205T000000Z
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
 SUMMARY:Carnival of Cultures\, Wonderings that changed the world
+LOCATION:The City School
 URL:https://elcportal.elc.ac.th/carnival-of-cultures/
 DESCRIPTION:Details: https://elcportal.elc.ac.th/carnival-of-cultures/
+END:VEVENT
+BEGIN:VEVENT
+UID:20270208-parent-workshop-supporting-behaviours@portal.elc.ac.th
+DTSTAMP:20270208T000000Z
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270209
+SUMMARY:Parent Workshop: Supporting Behaviours
+URL:https://elcportal.elc.ac.th/calendar/
+DESCRIPTION:Details: https://elcportal.elc.ac.th/calendar/
 END:VEVENT
 BEGIN:VEVENT
 UID:20270209-project-learning-journey-year-1-and-year-6@portal.elc.ac.th
@@ -698,39 +708,30 @@ URL:https://elcportal.elc.ac.th/project-learning-journeys/
 DESCRIPTION:Details: https://elcportal.elc.ac.th/project-learning-journeys/
 END:VEVENT
 BEGIN:VEVENT
-UID:20270211-project-through-the-years-at-elc@portal.elc.ac.th
-DTSTAMP:20270211T000000Z
-DTSTART;VALUE=DATE:20270211
-DTEND;VALUE=DATE:20270212
-SUMMARY:Project Through the Years at ELC
-URL:https://elcportal.elc.ac.th/project-learning-journeys/
-DESCRIPTION:Details: https://elcportal.elc.ac.th/project-learning-journeys/
-END:VEVENT
-BEGIN:VEVENT
-UID:20270212-project-through-the-years-at-elc@portal.elc.ac.th
-DTSTAMP:20270212T000000Z
-DTSTART;VALUE=DATE:20270212
-DTEND;VALUE=DATE:20270213
-SUMMARY:Project Through the Years at ELC
-URL:https://elcportal.elc.ac.th/project-learning-journeys/
-DESCRIPTION:Details: https://elcportal.elc.ac.th/project-learning-journeys/
-END:VEVENT
-BEGIN:VEVENT
-UID:20270212-project-in-kindergarten@portal.elc.ac.th
-DTSTAMP:20270212T000000Z
-DTSTART;VALUE=DATE:20270212
-DTEND;VALUE=DATE:20270213
-SUMMARY:Project in Kindergarten
-URL:https://elcportal.elc.ac.th/project-learning-journeys/
-DESCRIPTION:Details: https://elcportal.elc.ac.th/project-learning-journeys/
-END:VEVENT
-BEGIN:VEVENT
 UID:20270215-the-purple-elephant-s-atelier-experiences-at-the-city-school@portal.elc.ac.th
 DTSTAMP:20270215T000000Z
 DTSTART;VALUE=DATE:20270215
 DTEND;VALUE=DATE:20270217
 SUMMARY:The Purple Elephant's Atelier Experiences at The City School
 LOCATION:The City School
+URL:https://elcportal.elc.ac.th/calendar/
+DESCRIPTION:Details: https://elcportal.elc.ac.th/calendar/
+END:VEVENT
+BEGIN:VEVENT
+UID:20270217-parent-workshop-writing-in-k1-and-k2@portal.elc.ac.th
+DTSTAMP:20270217T000000Z
+DTSTART;VALUE=DATE:20270217
+DTEND;VALUE=DATE:20270218
+SUMMARY:Parent Workshop: Writing in K1 and K2\, For K1 and K2 families
+URL:https://elcportal.elc.ac.th/calendar/
+DESCRIPTION:Details: https://elcportal.elc.ac.th/calendar/
+END:VEVENT
+BEGIN:VEVENT
+UID:20270218-parent-workshop-writing-in-y1-to-y3@portal.elc.ac.th
+DTSTAMP:20270218T000000Z
+DTSTART;VALUE=DATE:20270218
+DTEND;VALUE=DATE:20270219
+SUMMARY:Parent Workshop: Writing in Y1 to Y3\, For Y1 to Y3 families
 URL:https://elcportal.elc.ac.th/calendar/
 DESCRIPTION:Details: https://elcportal.elc.ac.th/calendar/
 END:VEVENT
@@ -753,11 +754,21 @@ URL:https://elcportal.elc.ac.th/calendar/
 DESCRIPTION:Details: https://elcportal.elc.ac.th/calendar/
 END:VEVENT
 BEGIN:VEVENT
-UID:20270301-parent-coffee-morning@portal.elc.ac.th
+UID:20270301-festival-of-children-s-literature@portal.elc.ac.th
+DTSTAMP:20270301T000000Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270403
+SUMMARY:Festival of Children's Literature\, A month celebrating reading across the school
+LOCATION:The City School
+URL:https://elcportal.elc.ac.th/calendar/
+DESCRIPTION:Details: https://elcportal.elc.ac.th/calendar/
+END:VEVENT
+BEGIN:VEVENT
+UID:20270301-parent-coffee-morning-navigating-the-ai-terrain@portal.elc.ac.th
 DTSTAMP:20270301T000000Z
 DTSTART;VALUE=DATE:20270301
 DTEND;VALUE=DATE:20270302
-SUMMARY:Parent coffee morning
+SUMMARY:Parent coffee morning: Navigating the AI Terrain\, With Trevor and Katie
 URL:https://elcportal.elc.ac.th/calendar/
 DESCRIPTION:Details: https://elcportal.elc.ac.th/calendar/
 END:VEVENT
@@ -843,6 +854,15 @@ URL:https://elcportal.elc.ac.th/calendar/
 DESCRIPTION:Details: https://elcportal.elc.ac.th/calendar/
 END:VEVENT
 BEGIN:VEVENT
+UID:20270401-beyond-the-answer-making-sense-of-maths@portal.elc.ac.th
+DTSTAMP:20270401T000000Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:Beyond the Answer: Making Sense of Maths\, A parent workshop for Y1 to Y6 families
+URL:https://elcportal.elc.ac.th/calendar/
+DESCRIPTION:Details: https://elcportal.elc.ac.th/calendar/
+END:VEVENT
+BEGIN:VEVENT
 UID:20270405-songkran-holiday@portal.elc.ac.th
 DTSTAMP:20270405T000000Z
 DTSTART;VALUE=DATE:20270405
@@ -870,11 +890,29 @@ URL:https://elcportal.elc.ac.th/calendar/
 DESCRIPTION:Details: https://elcportal.elc.ac.th/calendar/
 END:VEVENT
 BEGIN:VEVENT
+UID:20270422-parent-workshop-word-inquiry@portal.elc.ac.th
+DTSTAMP:20270422T000000Z
+DTSTART;VALUE=DATE:20270422
+DTEND;VALUE=DATE:20270423
+SUMMARY:Parent Workshop: Word Inquiry\, Open to all families
+URL:https://elcportal.elc.ac.th/calendar/
+DESCRIPTION:Details: https://elcportal.elc.ac.th/calendar/
+END:VEVENT
+BEGIN:VEVENT
 UID:20270426-art-from-the-heart-exhibition-and-fundraising-week@portal.elc.ac.th
 DTSTAMP:20270426T000000Z
 DTSTART;VALUE=DATE:20270426
 DTEND;VALUE=DATE:20270430
 SUMMARY:Art From The Heart exhibition and fundraising week\, to 29 Apr
+URL:https://elcportal.elc.ac.th/calendar/
+DESCRIPTION:Details: https://elcportal.elc.ac.th/calendar/
+END:VEVENT
+BEGIN:VEVENT
+UID:20270426-k2-visits-year-1@portal.elc.ac.th
+DTSTAMP:20270426T000000Z
+DTSTART;VALUE=DATE:20270426
+DTEND;VALUE=DATE:20270429
+SUMMARY:K2 visits Year 1\, K2 children tour the Year 1 classrooms\, 26 to 28 Apr
 URL:https://elcportal.elc.ac.th/calendar/
 DESCRIPTION:Details: https://elcportal.elc.ac.th/calendar/
 END:VEVENT
@@ -893,24 +931,6 @@ DTSTAMP:20270504T000000Z
 DTSTART;VALUE=DATE:20270504
 DTEND;VALUE=DATE:20270505
 SUMMARY:Coronation Day Holiday
-URL:https://elcportal.elc.ac.th/calendar/
-DESCRIPTION:Details: https://elcportal.elc.ac.th/calendar/
-END:VEVENT
-BEGIN:VEVENT
-UID:20270505-little-steps-big-futures-charting-your-child-s-k-to-6-journey@portal.elc.ac.th
-DTSTAMP:20270505T000000Z
-DTSTART;VALUE=DATE:20270505
-DTEND;VALUE=DATE:20270506
-SUMMARY:Little Steps\, Big Futures: charting your child's K to 6 journey
-URL:https://elcportal.elc.ac.th/calendar/
-DESCRIPTION:Details: https://elcportal.elc.ac.th/calendar/
-END:VEVENT
-BEGIN:VEVENT
-UID:20270506-little-steps-big-futures-charting-your-child-s-k-to-6-journey@portal.elc.ac.th
-DTSTAMP:20270506T000000Z
-DTSTART;VALUE=DATE:20270506
-DTEND;VALUE=DATE:20270507
-SUMMARY:Little Steps\, Big Futures: charting your child's K to 6 journey
 URL:https://elcportal.elc.ac.th/calendar/
 DESCRIPTION:Details: https://elcportal.elc.ac.th/calendar/
 END:VEVENT
