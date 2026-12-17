@@ -1,6 +1,6 @@
 {
   "term": "Term 1",
-  "generated": "2026-12-17T04:24:31.128Z",
+  "generated": "2026-12-17T04:36:30.939Z",
   "events": [
     {
       "date": "2026-07-29",
@@ -976,8 +976,8 @@
       "aud": "parent",
       "nopage": true,
       "comunita": true,
-      "title": "Beyond the Answer: Making Sense of Maths",
-      "sub": "A parent workshop for Y1 to Y6 families"
+      "title": "Parent Workshop: Making Sense of Maths",
+      "sub": "Beyond the Answer, for Y1 to Y6 families"
     },
     {
       "date": "2027-04-05",
@@ -1205,6 +1205,15 @@
       "aud": "parent",
       "title": "Project Learning Journey: K2 and Year 6",
       "sub": "Emilia's class and Chrissy and Maddy's class"
+    },
+    {
+      "date": "2027-06-14",
+      "cat": "event",
+      "type": "purple",
+      "aud": "parent",
+      "nopage": true,
+      "title": "Y6 graduation dinner",
+      "sub": "For Y6 families"
     },
     {
       "date": "2027-06-18",

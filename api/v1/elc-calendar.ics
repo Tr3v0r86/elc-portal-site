@@ -881,11 +881,11 @@ URL:https://elcportal.elc.ac.th/calendar/
 DESCRIPTION:Details: https://elcportal.elc.ac.th/calendar/
 END:VEVENT
 BEGIN:VEVENT
-UID:20270401-beyond-the-answer-making-sense-of-maths@portal.elc.ac.th
+UID:20270401-parent-workshop-making-sense-of-maths@portal.elc.ac.th
 DTSTAMP:20270401T000000Z
 DTSTART;VALUE=DATE:20270401
 DTEND;VALUE=DATE:20270402
-SUMMARY:Beyond the Answer: Making Sense of Maths\, A parent workshop for Y1 to Y6 families
+SUMMARY:Parent Workshop: Making Sense of Maths\, Beyond the Answer\, for Y1 to Y6 families
 URL:https://elcportal.elc.ac.th/calendar/
 DESCRIPTION:Details: https://elcportal.elc.ac.th/calendar/
 END:VEVENT
@@ -1122,6 +1122,15 @@ DTEND;VALUE=DATE:20270609
 SUMMARY:Project Learning Journey: K2 and Year 6\, Emilia's class and Chrissy and Maddy's class
 URL:https://elcportal.elc.ac.th/project-learning-journeys/
 DESCRIPTION:Details: https://elcportal.elc.ac.th/project-learning-journeys/
+END:VEVENT
+BEGIN:VEVENT
+UID:20270614-y6-graduation-dinner@portal.elc.ac.th
+DTSTAMP:20270614T000000Z
+DTSTART;VALUE=DATE:20270614
+DTEND;VALUE=DATE:20270615
+SUMMARY:Y6 graduation dinner\, For Y6 families
+URL:https://elcportal.elc.ac.th/calendar/
+DESCRIPTION:Details: https://elcportal.elc.ac.th/calendar/
 END:VEVENT
 BEGIN:VEVENT
 UID:20270618-last-day-of-the-school-year@portal.elc.ac.th
