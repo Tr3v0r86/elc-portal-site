@@ -853,6 +853,7 @@ window.PORTAL = {
     { date: '2027-03-01', cat: 'event', type: 'purple', aud: 'parent', until: '2027-04-02', nopage: true, venue: 'The City School', title: 'Festival of Children\'s Literature', sub: 'A month celebrating reading across the school' },
     { date: '2027-03-01', cat: 'social', type: 'purple', aud: 'parent', nopage: true, comunita: true, title: 'Parent coffee morning: Navigating the AI Terrain', sub: 'With Trevor and Katie' },
     { date: '2027-03-04', cat: 'event', type: 'purple', aud: 'parent', nopage: true, comunita: true, title: 'K1- Y6 Book Character Parade', sub: '' },
+    { date: '2027-03-08', cat: 'event', type: 'purple', aud: 'parent', nopage: true, title: '200 Women: Who Will Change the Way You See the World', sub: 'A global exhibition coming to ELC for the month of March' },
     { date: '2027-03-13', cat: 'event', type: 'purple', aud: 'parent', href: 'open-house/', time: '8:15 am to 12 pm', title: 'Open House at The City School', sub: '' },
     { date: '2027-03-17', cat: 'workshop', type: 'purple', aud: 'parent', until: '2027-03-19', nopage: true, comunita: true, title: 'Books @53 Book Fair', sub: '' },
     { date: '2027-03-17', cat: 'event', type: 'purple', aud: 'child', until: '2027-03-18', nopage: true, title: 'Bookworm Foundation Visit', sub: 'Part of the Festival of Literature. Y1 to Y6 classes meet the Bookworm Foundation, the charity our book and bake sale supports, and learn how people who are blind read and experience the world.' },

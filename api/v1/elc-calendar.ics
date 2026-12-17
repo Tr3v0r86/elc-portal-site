@@ -800,6 +800,15 @@ URL:https://elcportal.elc.ac.th/calendar/
 DESCRIPTION:Details: https://elcportal.elc.ac.th/calendar/
 END:VEVENT
 BEGIN:VEVENT
+UID:20270308-200-women-who-will-change-the-way-you-see-the-world@portal.elc.ac.th
+DTSTAMP:20270308T000000Z
+DTSTART;VALUE=DATE:20270308
+DTEND;VALUE=DATE:20270309
+SUMMARY:200 Women: Who Will Change the Way You See the World\, A global exhibition coming to ELC for the month of March
+URL:https://elcportal.elc.ac.th/calendar/
+DESCRIPTION:Details: https://elcportal.elc.ac.th/calendar/
+END:VEVENT
+BEGIN:VEVENT
 UID:20270313-open-house-at-the-city-school@portal.elc.ac.th
 DTSTAMP:20270313T000000Z
 DTSTART:20270313T011500Z

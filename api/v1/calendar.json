@@ -1,6 +1,6 @@
 {
   "term": "Term 1",
-  "generated": "2026-12-17T02:24:39.071Z",
+  "generated": "2026-12-17T04:24:31.128Z",
   "events": [
     {
       "date": "2026-07-29",
@@ -885,6 +885,15 @@
       "comunita": true,
       "title": "K1- Y6 Book Character Parade",
       "sub": ""
+    },
+    {
+      "date": "2027-03-08",
+      "cat": "event",
+      "type": "purple",
+      "aud": "parent",
+      "nopage": true,
+      "title": "200 Women: Who Will Change the Way You See the World",
+      "sub": "A global exhibition coming to ELC for the month of March"
     },
     {
       "date": "2027-03-13",
