@@ -873,6 +873,7 @@ window.PORTAL = {
     { date: '2027-05-04', cat: 'holiday', type: 'purple', aud: 'holiday', nopage: true, title: 'Coronation Day Holiday', sub: '' },
     { date: '2027-05-07', cat: 'social', type: 'purple', aud: 'parent', href: 'project-learning-journeys/', title: 'Project Learning Journey: K1', sub: 'Rae\'s class' },
     { date: '2027-05-11', cat: 'social', type: 'purple', aud: 'parent', href: 'project-learning-journeys/', title: 'Project Learning Journey: K1 and Year 3', sub: 'Katie\'s and Sophie\'s classes' },
+    { date: '2027-05-12', cat: 'workshop', type: 'purple', aud: 'parent', nopage: true, title: 'Dove parent workshop', sub: 'For Dove families' },
     { date: '2027-05-12', cat: 'social', type: 'purple', aud: 'parent', href: 'project-learning-journeys/', title: 'Project Learning Journey: K1', sub: 'Sinead\'s class' },
     { date: '2027-05-13', cat: 'social', type: 'purple', aud: 'parent', href: 'project-learning-journeys/', title: 'Project Learning Journey: Year 3', sub: 'Keyyona\'s class' },
     { date: '2027-05-18', cat: 'social', type: 'purple', aud: 'parent', href: 'project-learning-journeys/', title: 'Project Learning Journey: K1 and Year 4', sub: 'Bee\'s and Carl\'s classes' },
