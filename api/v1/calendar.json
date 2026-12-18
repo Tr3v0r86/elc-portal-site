@@ -1,6 +1,6 @@
 {
   "term": "Term 1",
-  "generated": "2026-12-18T03:15:50.399Z",
+  "generated": "2026-12-18T03:57:53.421Z",
   "events": [
     {
       "date": "2026-07-29",
@@ -646,8 +646,11 @@
       "type": "purple",
       "aud": "parent",
       "nopage": true,
+      "ext": "https://form.jotform.com/263507995461468",
+      "time": "8:30 to 9:30 am",
+      "venue": "The Atrium",
       "comunita": true,
-      "title": "Parent coffee morning",
+      "title": "Carnival of Cultures: Parent coffee morning",
       "sub": ""
     },
     {

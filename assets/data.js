@@ -826,7 +826,7 @@ window.PORTAL = {
     { date: '2027-01-11', cat: 'event', type: 'gold', aud: 'child', nopage: true, title: 'School resumes for Term 2', sub: '' },
     { date: '2027-01-14', cat: 'athletics', type: 'purple', aud: 'child', href: 'fun-field-day/', title: 'Y2 to Y6 Fun Field Day', sub: '' },
     { date: '2027-01-15', cat: 'workshop', type: 'purple', aud: 'parent', href: 'community/', ext: 'https://form.jotform.com/263470671732459', time: '8:15 to 9:30 am', venue: 'Atelier of Future Artisans (Rebecca\'s Atelier)', title: 'Y1 and Y2 Physics of Light Atelier Experience', sub: 'A hands-on morning for Y1 and Y2 parents, exploring how children learn about light. Places limited to 20.' },
-    { date: '2027-01-18', cat: 'social', type: 'purple', aud: 'parent', nopage: true, comunita: true, title: 'Parent coffee morning', sub: '' },
+    { date: '2027-01-18', cat: 'social', type: 'purple', aud: 'parent', nopage: true, ext: 'https://form.jotform.com/263507995461468', time: '8:30 to 9:30 am', venue: 'The Atrium', comunita: true, title: 'Carnival of Cultures: Parent coffee morning', sub: '' },
     { date: '2027-01-19', cat: 'social', type: 'purple', aud: 'parent', href: 'project-learning-journeys/', title: 'Project Learning Journey: Year 3', sub: 'Sophie\'s class' },
     { date: '2027-01-21', cat: 'event', type: 'purple', aud: 'child', until: '2027-01-22', nopage: true, title: 'Author Visit with Laura Wall', sub: 'K1 to Y1 workshops with the author and illustrator of the Goose picture books.' },
     { date: '2027-01-21', cat: 'social', type: 'purple', aud: 'parent', href: 'project-learning-journeys/', title: 'Project Learning Journey: Year 4', sub: 'Lauren\'s class' },

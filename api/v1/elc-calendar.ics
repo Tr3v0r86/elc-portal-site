@@ -554,11 +554,12 @@ URL:https://elcportal.elc.ac.th/community/
 DESCRIPTION:Details: https://elcportal.elc.ac.th/community/
 END:VEVENT
 BEGIN:VEVENT
-UID:20270118-parent-coffee-morning@portal.elc.ac.th
+UID:20270118-carnival-of-cultures-parent-coffee-morning@portal.elc.ac.th
 DTSTAMP:20270118T000000Z
-DTSTART;VALUE=DATE:20270118
-DTEND;VALUE=DATE:20270119
-SUMMARY:Parent coffee morning
+DTSTART:20270118T013000Z
+DTEND:20270118T023000Z
+SUMMARY:Carnival of Cultures: Parent coffee morning
+LOCATION:The Atrium
 URL:https://elcportal.elc.ac.th/calendar/
 DESCRIPTION:Details: https://elcportal.elc.ac.th/calendar/
 END:VEVENT
