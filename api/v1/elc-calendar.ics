@@ -709,16 +709,6 @@ URL:https://elcportal.elc.ac.th/project-learning-journeys/
 DESCRIPTION:Details: https://elcportal.elc.ac.th/project-learning-journeys/
 END:VEVENT
 BEGIN:VEVENT
-UID:20270215-the-purple-elephant-s-atelier-experiences-at-the-city-school@portal.elc.ac.th
-DTSTAMP:20270215T000000Z
-DTSTART;VALUE=DATE:20270215
-DTEND;VALUE=DATE:20270217
-SUMMARY:The Purple Elephant's Atelier Experiences at The City School
-LOCATION:The City School
-URL:https://elcportal.elc.ac.th/calendar/
-DESCRIPTION:Details: https://elcportal.elc.ac.th/calendar/
-END:VEVENT
-BEGIN:VEVENT
 UID:20270217-dove-parent-workshop@portal.elc.ac.th
 DTSTAMP:20270217T000000Z
 DTSTART:20270217T030000Z
@@ -923,15 +913,6 @@ DTSTAMP:20270422T000000Z
 DTSTART;VALUE=DATE:20270422
 DTEND;VALUE=DATE:20270423
 SUMMARY:Parent Workshop: Word Inquiry\, Open to all families
-URL:https://elcportal.elc.ac.th/calendar/
-DESCRIPTION:Details: https://elcportal.elc.ac.th/calendar/
-END:VEVENT
-BEGIN:VEVENT
-UID:20270426-art-from-the-heart-exhibition-and-fundraising-week@portal.elc.ac.th
-DTSTAMP:20270426T000000Z
-DTSTART;VALUE=DATE:20270426
-DTEND;VALUE=DATE:20270430
-SUMMARY:Art From The Heart exhibition and fundraising week\, to 29 Apr
 URL:https://elcportal.elc.ac.th/calendar/
 DESCRIPTION:Details: https://elcportal.elc.ac.th/calendar/
 END:VEVENT

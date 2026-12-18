@@ -281,7 +281,11 @@
         var o = {};
         head.forEach(function (h, i) { o[h] = (r[i] || "").trim(); });
         return o;
-      }).filter(function (o) { return o.date && o.title; }).map(function (o) {
+      /* Ticked rows only, pull-events.py's TRUTHY rule for families: an unticked row is held,
+         and showing it here made colleagues read removed dates as still live (18 Dec). */
+      }).filter(function (o) {
+        return o.date && o.title && ["yes", "true", "1", "x", "y"].indexOf((o.confirmed || "").toLowerCase()) > -1;
+      }).map(function (o) {
         return { campus: campus, date: o.date, until: o.until || "", cat: o.cat || "event",
                  aud: o.aud || "", title: o.title, time: o.time || "", venue: o.venue || "",
                  cohort: o.cohort || "", href: o.href || "" };

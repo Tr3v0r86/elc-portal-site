@@ -1,6 +1,6 @@
 {
   "term": "Term 1",
-  "generated": "2026-12-18T03:57:53.421Z",
+  "generated": "2026-12-18T04:26:51.241Z",
   "events": [
     {
       "date": "2026-07-29",
@@ -789,18 +789,6 @@
       "sub": "Rowan's class"
     },
     {
-      "date": "2027-02-15",
-      "cat": "event",
-      "type": "purple",
-      "aud": "parent",
-      "until": "2027-02-16",
-      "nopage": true,
-      "venue": "The City School",
-      "comunita": true,
-      "title": "The Purple Elephant's Atelier Experiences at The City School",
-      "sub": ""
-    },
-    {
       "date": "2027-02-17",
       "cat": "workshop",
       "type": "purple",
@@ -1020,16 +1008,6 @@
       "comunita": true,
       "title": "Parent Workshop: Word Inquiry",
       "sub": "Open to all families"
-    },
-    {
-      "date": "2027-04-26",
-      "cat": "event",
-      "type": "purple",
-      "aud": "parent",
-      "until": "2027-04-29",
-      "nopage": true,
-      "title": "Art From The Heart exhibition and fundraising week",
-      "sub": "to 29 Apr"
     },
     {
       "date": "2027-04-26",
