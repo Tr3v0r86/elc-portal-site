@@ -888,6 +888,7 @@ window.PORTAL = {
     { date: '2027-06-02', cat: 'social', type: 'purple', aud: 'parent', href: 'project-learning-journeys/', title: 'Project Learning Journey: K2 and Year 2', sub: 'Jess\'s and Eric\'s classes' },
     { date: '2027-06-03', cat: 'holiday', type: 'purple', aud: 'holiday', nopage: true, title: 'The Queen\'s Birthday', sub: 'No school' },
     { date: '2027-06-04', cat: 'social', type: 'purple', aud: 'parent', href: 'project-learning-journeys/', title: 'Project Learning Journey: Year 2', sub: 'Julie\'s class' },
+    { date: '2027-06-06', cat: 'event', type: 'purple', aud: 'parent', href: 'friendly-football/', title: 'Friendly football', sub: 'For parents, staff and children' },
     { date: '2027-06-07', cat: 'social', type: 'purple', aud: 'parent', nopage: true, comunita: true, title: 'Parent coffee morning', sub: '' },
     { date: '2027-06-08', cat: 'social', type: 'purple', aud: 'parent', href: 'project-learning-journeys/', title: 'Project Learning Journey: K2 and Year 6', sub: 'Emilia\'s class and Chrissy and Maddy\'s class' },
     { date: '2027-06-14', cat: 'event', type: 'purple', aud: 'parent', nopage: true, title: 'Y6 graduation dinner', sub: 'For Y6 families' },

@@ -1,6 +1,6 @@
 {
   "term": "Term 1",
-  "generated": "2026-12-17T05:03:10.824Z",
+  "generated": "2026-12-18T00:04:27.033Z",
   "events": [
     {
       "date": "2026-07-29",
@@ -1196,6 +1196,14 @@
       "aud": "parent",
       "title": "Project Learning Journey: Year 2",
       "sub": "Julie's class"
+    },
+    {
+      "date": "2027-06-06",
+      "cat": "event",
+      "type": "purple",
+      "aud": "parent",
+      "title": "Friendly football",
+      "sub": "For parents, staff and children"
     },
     {
       "date": "2027-06-07",
