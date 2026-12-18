@@ -1,6 +1,6 @@
 {
   "term": "Term 1",
-  "generated": "2026-12-18T04:26:51.241Z",
+  "generated": "2026-12-18T04:48:03.437Z",
   "events": [
     {
       "date": "2026-07-29",
@@ -642,6 +642,14 @@
     },
     {
       "date": "2027-01-18",
+      "cat": "event",
+      "type": "purple",
+      "aud": "parent",
+      "title": "ASA Season 2 enrolments open",
+      "sub": ""
+    },
+    {
+      "date": "2027-01-18",
       "cat": "social",
       "type": "purple",
       "aud": "parent",
@@ -710,6 +718,15 @@
       "aud": "parent",
       "title": "Project Learning Journey: Year 2 and Year 4",
       "sub": "Julie's and Carl's classes"
+    },
+    {
+      "date": "2027-02-01",
+      "cat": "event",
+      "type": "gold",
+      "aud": "child",
+      "nopage": true,
+      "title": "ASA Season 2 starts",
+      "sub": ""
     },
     {
       "date": "2027-02-01",
@@ -1203,6 +1220,15 @@
       "aud": "parent",
       "title": "Project Learning Journey: K2 and Year 6",
       "sub": "Emilia's class and Chrissy and Maddy's class"
+    },
+    {
+      "date": "2027-06-11",
+      "cat": "event",
+      "type": "gold",
+      "aud": "child",
+      "nopage": true,
+      "title": "Last day of Season 2 ASAs",
+      "sub": ""
     },
     {
       "date": "2027-06-14",

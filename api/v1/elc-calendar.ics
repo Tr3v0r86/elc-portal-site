@@ -554,6 +554,15 @@ URL:https://elcportal.elc.ac.th/community/
 DESCRIPTION:Details: https://elcportal.elc.ac.th/community/
 END:VEVENT
 BEGIN:VEVENT
+UID:20270118-asa-season-2-enrolments-open@portal.elc.ac.th
+DTSTAMP:20270118T000000Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+SUMMARY:ASA Season 2 enrolments open
+URL:https://elcportal.elc.ac.th/asa/
+DESCRIPTION:Details: https://elcportal.elc.ac.th/asa/
+END:VEVENT
+BEGIN:VEVENT
 UID:20270118-carnival-of-cultures-parent-coffee-morning@portal.elc.ac.th
 DTSTAMP:20270118T000000Z
 DTSTART:20270118T013000Z
@@ -625,6 +634,15 @@ DTEND;VALUE=DATE:20270130
 SUMMARY:Project Learning Journey: Year 2 and Year 4\, Julie's and Carl's classes
 URL:https://elcportal.elc.ac.th/project-learning-journeys/
 DESCRIPTION:Details: https://elcportal.elc.ac.th/project-learning-journeys/
+END:VEVENT
+BEGIN:VEVENT
+UID:20270201-asa-season-2-starts@portal.elc.ac.th
+DTSTAMP:20270201T000000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:ASA Season 2 starts
+URL:https://elcportal.elc.ac.th/calendar/
+DESCRIPTION:Details: https://elcportal.elc.ac.th/calendar/
 END:VEVENT
 BEGIN:VEVENT
 UID:20270201-parent-coffee-morning@portal.elc.ac.th
@@ -1122,6 +1140,15 @@ DTEND;VALUE=DATE:20270609
 SUMMARY:Project Learning Journey: K2 and Year 6\, Emilia's class and Chrissy and Maddy's class
 URL:https://elcportal.elc.ac.th/project-learning-journeys/
 DESCRIPTION:Details: https://elcportal.elc.ac.th/project-learning-journeys/
+END:VEVENT
+BEGIN:VEVENT
+UID:20270611-last-day-of-season-2-asas@portal.elc.ac.th
+DTSTAMP:20270611T000000Z
+DTSTART;VALUE=DATE:20270611
+DTEND;VALUE=DATE:20270612
+SUMMARY:Last day of Season 2 ASAs
+URL:https://elcportal.elc.ac.th/calendar/
+DESCRIPTION:Details: https://elcportal.elc.ac.th/calendar/
 END:VEVENT
 BEGIN:VEVENT
 UID:20270614-y6-graduation-dinner@portal.elc.ac.th

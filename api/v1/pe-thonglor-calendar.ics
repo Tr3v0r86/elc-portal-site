@@ -431,8 +431,8 @@ BEGIN:VEVENT
 UID:20270726-elc-summer-festival-of-the-arts-session-2@portal.elc.ac.th
 DTSTAMP:20270726T000000Z
 DTSTART;VALUE=DATE:20270726
-DTEND;VALUE=DATE:20270731
-SUMMARY:ELC Summer Festival of the Arts\, Session 2\, 26 to 30 Jul
+DTEND;VALUE=DATE:20270814
+SUMMARY:ELC Summer Festival of the Arts\, Session 2\, 26 Jul to 13 Aug
 URL:https://elcportal.elc.ac.th/calendar/
 DESCRIPTION:Details: https://elcportal.elc.ac.th/calendar/
 END:VEVENT

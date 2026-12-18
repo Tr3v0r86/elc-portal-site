@@ -826,6 +826,7 @@ window.PORTAL = {
     { date: '2027-01-11', cat: 'event', type: 'gold', aud: 'child', nopage: true, title: 'School resumes for Term 2', sub: '' },
     { date: '2027-01-14', cat: 'athletics', type: 'purple', aud: 'child', href: 'fun-field-day/', title: 'Y2 to Y6 Fun Field Day', sub: '' },
     { date: '2027-01-15', cat: 'workshop', type: 'purple', aud: 'parent', href: 'community/', ext: 'https://form.jotform.com/263470671732459', time: '8:15 to 9:30 am', venue: 'Atelier of Future Artisans (Rebecca\'s Atelier)', title: 'Y1 and Y2 Physics of Light Atelier Experience', sub: 'A hands-on morning for Y1 and Y2 parents, exploring how children learn about light. Places limited to 20.' },
+    { date: '2027-01-18', cat: 'event', type: 'purple', aud: 'parent', href: 'asa/', title: 'ASA Season 2 enrolments open', sub: '' },
     { date: '2027-01-18', cat: 'social', type: 'purple', aud: 'parent', nopage: true, ext: 'https://form.jotform.com/263507995461468', time: '8:30 to 9:30 am', venue: 'The Atrium', comunita: true, title: 'Carnival of Cultures: Parent coffee morning', sub: '' },
     { date: '2027-01-19', cat: 'social', type: 'purple', aud: 'parent', href: 'project-learning-journeys/', title: 'Project Learning Journey: Year 3', sub: 'Sophie\'s class' },
     { date: '2027-01-21', cat: 'event', type: 'purple', aud: 'child', until: '2027-01-22', nopage: true, title: 'Author Visit with Laura Wall', sub: 'K1 to Y1 workshops with the author and illustrator of the Goose picture books.' },
@@ -834,6 +835,7 @@ window.PORTAL = {
     { date: '2027-01-27', cat: 'social', type: 'purple', aud: 'parent', href: 'project-learning-journeys/', title: 'Project Learning Journey: K2 and Year 2', sub: 'Jess\'s and Eric\'s classes' },
     { date: '2027-01-28', cat: 'social', type: 'purple', aud: 'parent', href: 'project-learning-journeys/', title: 'Project Learning Journey: K2', sub: 'Kelly\'s class' },
     { date: '2027-01-29', cat: 'social', type: 'purple', aud: 'parent', href: 'project-learning-journeys/', title: 'Project Learning Journey: Year 2 and Year 4', sub: 'Julie\'s and Carl\'s classes' },
+    { date: '2027-02-01', cat: 'event', type: 'gold', aud: 'child', nopage: true, title: 'ASA Season 2 starts', sub: '' },
     { date: '2027-02-01', cat: 'social', type: 'purple', aud: 'parent', nopage: true, comunita: true, title: 'Parent coffee morning', sub: '' },
     { date: '2027-02-02', cat: 'social', type: 'purple', aud: 'parent', href: 'project-learning-journeys/', title: 'Project Learning Journey: K2 and Year 1', sub: 'Izzy\'s and Meg\'s classes' },
     { date: '2027-02-03', cat: 'social', type: 'purple', aud: 'parent', href: 'project-learning-journeys/', title: 'Project Learning Journey: K2 and Year 5', sub: 'Nasreen\'s class and Clifford and Athena\'s class' },
@@ -889,6 +891,7 @@ window.PORTAL = {
     { date: '2027-06-06', cat: 'event', type: 'purple', aud: 'parent', href: 'friendly-football/', title: 'Friendly football', sub: 'For parents, staff and children' },
     { date: '2027-06-07', cat: 'social', type: 'purple', aud: 'parent', nopage: true, comunita: true, title: 'Parent coffee morning', sub: '' },
     { date: '2027-06-08', cat: 'social', type: 'purple', aud: 'parent', href: 'project-learning-journeys/', title: 'Project Learning Journey: K2 and Year 6', sub: 'Emilia\'s class and Chrissy and Maddy\'s class' },
+    { date: '2027-06-11', cat: 'event', type: 'gold', aud: 'child', nopage: true, title: 'Last day of Season 2 ASAs', sub: '' },
     { date: '2027-06-14', cat: 'event', type: 'purple', aud: 'parent', nopage: true, title: 'Y6 graduation dinner', sub: 'For Y6 families' },
     { date: '2027-06-18', cat: 'event', type: 'gold', aud: 'child', nopage: true, title: 'Last day of the school year', sub: 'Hometime 11:30 for K1 and K2, 12:00 for Y1 to Y6' },
     { date: '2027-06-21', cat: 'event', type: 'purple', aud: 'parent', until: '2027-07-02', nopage: true, ext: 'https://www.elc.ac.th/summer-school/', title: 'ELC Summer Festival of the Arts, Session 1', sub: 'to 2 Jul' },
@@ -1004,7 +1007,7 @@ window.PORTAL = {
     { date: '2027-06-21', cat: 'event', type: 'purple', aud: 'child', until: '2027-06-30', nopage: true, ext: 'https://www.elc.ac.th/summer-school/', pe: 'thonglor', title: 'ELC Summer Festival of the Arts, Session 1', sub: 'to 30 Jun' },
     { date: '2027-07-01', cat: 'event', type: 'purple', aud: 'child', until: '2027-07-09', nopage: true, ext: 'https://www.elc.ac.th/summer-school/', pe: 'thonglor', title: 'ELC Summer Festival of the Arts, Session 1', sub: 'to 9 Jul' },
     { date: '2027-07-12', cat: 'holiday', type: 'purple', aud: 'holiday', until: '2027-07-23', nopage: true, pe: 'thonglor', title: 'Holiday: Office and Accounting open', sub: 'to 23 Jul' },
-    { date: '2027-07-26', cat: 'event', type: 'purple', aud: 'child', until: '2027-07-30', nopage: true, ext: 'https://www.elc.ac.th/summer-school/', pe: 'thonglor', title: 'ELC Summer Festival of the Arts, Session 2', sub: '26 to 30 Jul' },
+    { date: '2027-07-26', cat: 'event', type: 'purple', aud: 'child', until: '2027-08-13', nopage: true, ext: 'https://www.elc.ac.th/summer-school/', pe: 'thonglor', title: 'ELC Summer Festival of the Arts, Session 2', sub: '26 Jul to 13 Aug' },
     { date: '2027-07-28', cat: 'holiday', type: 'purple', aud: 'holiday', nopage: true, pe: 'thonglor', title: 'King Vajiralongkorn\'s Birthday Holiday', sub: '' }
   ],
   // END SHEET-OWNED: peEvents
